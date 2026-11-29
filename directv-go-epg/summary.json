@@ -1,9 +1,9 @@
 {
   "catalog_channels": 312,
-  "matched_channels": 266,
-  "unmatched_channels": 46,
-  "match_rate_percent": 85.3,
-  "programmes_written": 24500,
+  "matched_channels": 256,
+  "unmatched_channels": 56,
+  "match_rate_percent": 82.1,
+  "programmes_written": 23177,
   "source_status": [
     {
       "source": "us2",
@@ -13,39 +13,38 @@
     },
     {
       "source": "locals",
-      "ok": true,
-      "channels": 4471,
-      "programmes": 541020
+      "ok": false,
+      "error": "ParseError('unclosed token: line 1315681, column 4')"
     },
     {
       "source": "usent",
       "ok": true,
       "channels": 130,
-      "programmes": 14440
+      "programmes": 14526
     },
     {
       "source": "tubi",
       "ok": true,
       "channels": 277,
-      "programmes": 13329
+      "programmes": 13505
     },
     {
       "source": "prime",
       "ok": true,
-      "channels": 606,
-      "programmes": 48642
+      "channels": 608,
+      "programmes": 47960
     },
     {
       "source": "pluto",
       "ok": true,
       "channels": 459,
-      "programmes": 8883
+      "programmes": 9332
     },
     {
       "source": "samsung",
       "ok": true,
       "channels": 594,
-      "programmes": 5046
+      "programmes": 4953
     },
     {
       "source": "plex",
@@ -57,7 +56,7 @@
       "source": "roku",
       "ok": true,
       "channels": 742,
-      "programmes": 67212
+      "programmes": 66954
     }
   ]
 }
