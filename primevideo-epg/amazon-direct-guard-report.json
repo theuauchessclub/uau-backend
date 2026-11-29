@@ -1,6 +1,21 @@
 {
-  "amazon_channels_before": 0,
-  "amazon_channels_kept_for_safe_merge": 0,
-  "amazon_channels_removed_from_fuzzy_merge": 0,
-  "removed": []
+  "amazon_channels_before": 24,
+  "amazon_channels_kept_for_safe_merge": 10,
+  "amazon_channels_removed_from_fuzzy_merge": 14,
+  "removed": [
+    "FOX LOCAL Minnesota",
+    "FOX Local Atlanta",
+    "FOX Local Austin",
+    "FOX Local Chicago",
+    "FOX Local Dallas Fort Worth",
+    "FOX Local Detroit",
+    "FOX Local Houston",
+    "FOX Local Los Angeles",
+    "FOX Local Milwaukee",
+    "FOX Local New York",
+    "FOX Local Orlando",
+    "FOX Local Philadelphia",
+    "FOX Local San Francisco",
+    "Telemundo Suroeste"
+  ]
 }
