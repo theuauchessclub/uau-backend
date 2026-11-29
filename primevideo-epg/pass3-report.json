@@ -1,15 +1,15 @@
 {
-  "starting_unmatched": 827,
+  "starting_unmatched": 836,
   "candidate_names_loaded": 10859,
-  "provisional_matches": 474,
-  "new_matches_with_programmes": 456,
-  "remaining_unmatched": 362,
-  "combined_match_rate_percent": 58.9,
-  "programmes_added": 27741,
+  "provisional_matches": 480,
+  "new_matches_with_programmes": 462,
+  "remaining_unmatched": 365,
+  "combined_match_rate_percent": 58.6,
+  "programmes_added": 28304,
   "source_programmes": {
-    "pluto": 2269,
-    "samsung": 1127,
-    "roku": 9410,
+    "pluto": 2441,
+    "samsung": 1120,
+    "roku": 9808,
     "canada": 4278,
     "uk": 1886,
     "rakuten": 4791,
@@ -78,19 +78,19 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 918,
-      "bytes": 939592
+      "bytes": 976404
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1188,
-      "bytes": 518711
+      "bytes": 514953
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1484,
-      "bytes": 3444350
+      "bytes": 3422002
     },
     {
       "source": "plex_mjh",
@@ -187,6 +187,16 @@
       "source": "roku",
       "epg_id": "a480d18b23c655d38e2f2bf7275c02cb",
       "source_display": "ABC7 Chicago",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: ABC7 NEW YORK RAW",
+      "base_name": "ABC7 NEW YORK",
+      "stream_id": "",
+      "source": "roku",
+      "epg_id": "65f1e34427ef5d61a2db61cb9a2819d0",
+      "source_display": "ABC7 New York",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -661,12 +671,32 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: CBS NEWS LOS ANGELES RAW",
+      "base_name": "CBS NEWS LOS ANGELES",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "5dc9b875e280c80009a8a44a",
+      "source_display": "CBS News Los Angeles",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: CBS NEWS MINNESOTA RAW",
       "base_name": "CBS NEWS MINNESOTA",
       "stream_id": "",
       "source": "pluto",
       "epg_id": "5eb1b0bf2240d8000732a09c",
       "source_display": "CBS News Minnesota",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: CBS NEWS NEW YORK RAW",
+      "base_name": "CBS NEWS NEW YORK",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "5dc9b8223687ff000936ed79",
+      "source_display": "CBS News New York",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -2011,6 +2041,26 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: NBC 4 LOS ANGELES NEWS RAW",
+      "base_name": "NBC 4 LOS ANGELES NEWS",
+      "stream_id": "",
+      "source": "roku",
+      "epg_id": "7a725b0bd4935ce7bbbd18bdd3e4b5d7",
+      "source_display": "NBC 4 Los Angeles News",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: NBC 4 NEW YORK NEWS RAW",
+      "base_name": "NBC 4 NEW YORK NEWS",
+      "stream_id": "",
+      "source": "roku",
+      "epg_id": "f389d9e365a5526b93b076fbb73a8160",
+      "source_display": "NBC 4 New York News",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: NBC 4 WASHINGTON NEWS RAW",
       "base_name": "NBC 4 WASHINGTON NEWS",
       "stream_id": "",
@@ -2639,6 +2689,16 @@
       "source_display": "Team USA TV",
       "score": 95.0,
       "method": "pass3-fuzzy"
+    },
+    {
+      "name": "PRIME: TELEMUNDO NOTICIAS CALIFORNIA RAW",
+      "base_name": "TELEMUNDO NOTICIAS CALIFORNIA",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "65790feacbd0d60008fac87a",
+      "source_display": "Telemundo Noticias California",
+      "score": 100.0,
+      "method": "pass3-exact"
     },
     {
       "name": "PRIME: THE ADDAMS FAMILY RAW",
