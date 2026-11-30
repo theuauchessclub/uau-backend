@@ -1,32 +1,33 @@
 {
   "catalog_channels": 213,
-  "matched_channels": 129,
-  "unmatched_channels": 84,
-  "match_rate_percent": 60.6,
-  "programmes_written": 14409,
+  "matched_channels": 130,
+  "unmatched_channels": 83,
+  "match_rate_percent": 61.0,
+  "programmes_written": 14688,
   "source_status": [
     {
       "source": "us2",
       "ok": true,
       "channels": 792,
-      "programmes": 82286
+      "programmes": 82839
     },
     {
       "source": "locals",
-      "ok": false,
-      "error": "ParseError('unclosed token: line 1315681, column 4')"
+      "ok": true,
+      "channels": 4471,
+      "programmes": 562587
     },
     {
       "source": "tubi",
       "ok": true,
-      "channels": 277,
-      "programmes": 13505
+      "channels": 181,
+      "programmes": 9092
     },
     {
       "source": "prime",
       "ok": true,
-      "channels": 605,
-      "programmes": 43764
+      "channels": 618,
+      "programmes": 46654
     }
   ]
 }
