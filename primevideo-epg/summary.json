@@ -1,9 +1,9 @@
 {
   "channels_total": 955,
-  "channels_matched": 636,
-  "channels_unmatched": 319,
-  "match_rate_percent": 66.6,
-  "programmes_written": 48269,
+  "channels_matched": 642,
+  "channels_unmatched": 313,
+  "match_rate_percent": 67.2,
+  "programmes_written": 48396,
   "source_status": [
     {
       "source": "us2",
@@ -17,7 +17,7 @@
     },
     {
       "source": "sports",
-      "ids": 297,
+      "ids": 299,
       "ok": true
     },
     {
@@ -32,35 +32,35 @@
     }
   ],
   "source_programmes": {
-    "us2": 11291,
-    "locals": 6859,
-    "plex": 2403,
-    "amazon_direct": 18,
-    "pass3_pluto": 1972,
-    "pass3_samsung": 1101,
-    "pass3_roku": 9156,
-    "pass3_plex_mjh": 2453,
-    "pass3_canada": 4444,
-    "pass3_uk": 1829,
+    "us2": 11278,
+    "locals": 6646,
+    "plex": 2373,
+    "amazon_direct": 48,
+    "pass3_pluto": 2423,
+    "pass3_samsung": 1094,
+    "pass3_roku": 9745,
+    "pass3_plex_mjh": 1732,
+    "pass3_canada": 4300,
+    "pass3_uk": 1809,
     "pass3_whaletv": 0,
-    "pass3_fanduel": 176,
-    "pass3_rakuten": 3185,
-    "pass3_australia": 3314,
+    "pass3_fanduel": 192,
+    "pass3_rakuten": 3401,
+    "pass3_australia": 3298,
     "pass3_distro": 0,
-    "pass3_tbnplus": 169
+    "pass3_tbnplus": 168
   },
   "amazon_direct_channels": 3,
-  "amazon_direct_programmes": 18,
-  "pass3_new_channels": 495,
-  "pass3_programmes": 27799,
+  "amazon_direct_programmes": 48,
+  "pass3_new_channels": 501,
+  "pass3_programmes": 28162,
   "catalog_entries_total": 1032,
   "catalog_unique_channels": 955,
   "duplicate_catalog_entries": 77,
-  "matched_unique_channels": 636,
-  "unmatched_unique_channels": 319,
-  "unique_match_rate_percent": 66.6,
-  "covered_catalog_entries": 701,
-  "entry_coverage_percent": 67.9,
-  "unmatched_report_rows": 331,
-  "unmatched_report_unique_names": 319
+  "matched_unique_channels": 642,
+  "unmatched_unique_channels": 313,
+  "unique_match_rate_percent": 67.2,
+  "covered_catalog_entries": 708,
+  "entry_coverage_percent": 68.6,
+  "unmatched_report_rows": 324,
+  "unmatched_report_unique_names": 313
 }
