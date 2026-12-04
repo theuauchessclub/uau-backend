@@ -8117,16 +8117,6 @@
   <channel id="US: HBO FAMILY HD">
     <display-name>US: HBO FAMILY HD</display-name>
   </channel>
-  <programme channel="US: HBO FAMILY HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>HBO FAMILY</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: HBO FAMILY HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>HBO FAMILY</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: HBO FAMILY HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>HBO FAMILY</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -8273,6 +8263,16 @@
     <category>Movies</category>
   </programme>
   <programme channel="US: HBO FAMILY HD" start="20261212020000 +0000" stop="20261212080000 +0000">
+    <title>HBO FAMILY</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: HBO FAMILY HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>HBO FAMILY</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: HBO FAMILY HD" start="20261212140000 +0000" stop="20261212200000 +0000">
     <title>HBO FAMILY</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
@@ -20485,16 +20485,6 @@
   <channel id="US: AMC THRILLERS 4K">
     <display-name>US: AMC THRILLERS 4K</display-name>
   </channel>
-  <programme channel="US: AMC THRILLERS 4K" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>AMC THRILLERS</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: AMC THRILLERS 4K" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>AMC THRILLERS</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: AMC THRILLERS 4K" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>AMC THRILLERS</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -20641,6 +20631,16 @@
     <category>Movies</category>
   </programme>
   <programme channel="US: AMC THRILLERS 4K" start="20261212020000 +0000" stop="20261212080000 +0000">
+    <title>AMC THRILLERS</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: AMC THRILLERS 4K" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>AMC THRILLERS</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: AMC THRILLERS 4K" start="20261212140000 +0000" stop="20261212200000 +0000">
     <title>AMC THRILLERS</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
@@ -80317,16 +80317,6 @@
   <channel id="US: PETER GRIFFIN 24H">
     <display-name>US: PETER GRIFFIN 24H</display-name>
   </channel>
-  <programme channel="US: PETER GRIFFIN 24H" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>PETER GRIFFIN 24H</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: PETER GRIFFIN 24H" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>PETER GRIFFIN 24H</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: PETER GRIFFIN 24H" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>PETER GRIFFIN 24H</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -80477,19 +80467,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: PETER GRIFFIN 24H" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>PETER GRIFFIN 24H</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: PETER GRIFFIN 24H" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>PETER GRIFFIN 24H</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: PBS ARIZONA PHOENIX HD">
     <display-name>US: PBS ARIZONA PHOENIX HD</display-name>
   </channel>
-  <programme channel="US: PBS ARIZONA PHOENIX HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>PBS ARIZONA PHOENIX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: PBS ARIZONA PHOENIX HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>PBS ARIZONA PHOENIX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: PBS ARIZONA PHOENIX HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>PBS ARIZONA PHOENIX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -80636,6 +80626,16 @@
     <category>Movies</category>
   </programme>
   <programme channel="US: PBS ARIZONA PHOENIX HD" start="20261212020000 +0000" stop="20261212080000 +0000">
+    <title>PBS ARIZONA PHOENIX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: PBS ARIZONA PHOENIX HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>PBS ARIZONA PHOENIX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: PBS ARIZONA PHOENIX HD" start="20261212140000 +0000" stop="20261212200000 +0000">
     <title>PBS ARIZONA PHOENIX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
@@ -100109,16 +100109,6 @@
   <channel id="US: CINEMAX MOREMAX HDAR">
     <display-name>US: CINEMAX MOREMAX HDAR</display-name>
   </channel>
-  <programme channel="US: CINEMAX MOREMAX HDAR" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>CINEMAX MOREMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: CINEMAX MOREMAX HDAR" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>CINEMAX MOREMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: CINEMAX MOREMAX HDAR" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>CINEMAX MOREMAX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -100269,19 +100259,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: CINEMAX MOREMAX HDAR" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>CINEMAX MOREMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: CINEMAX MOREMAX HDAR" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>CINEMAX MOREMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: CINEMAX THRILLERMAX HD">
     <display-name>US: CINEMAX THRILLERMAX HD</display-name>
   </channel>
-  <programme channel="US: CINEMAX THRILLERMAX HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>CINEMAX THRILLERMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: CINEMAX THRILLERMAX HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>CINEMAX THRILLERMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: CINEMAX THRILLERMAX HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>CINEMAX THRILLERMAX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -100428,6 +100418,16 @@
     <category>Movies</category>
   </programme>
   <programme channel="US: CINEMAX THRILLERMAX HD" start="20261212020000 +0000" stop="20261212080000 +0000">
+    <title>CINEMAX THRILLERMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: CINEMAX THRILLERMAX HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>CINEMAX THRILLERMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: CINEMAX THRILLERMAX HD" start="20261212140000 +0000" stop="20261212200000 +0000">
     <title>CINEMAX THRILLERMAX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
@@ -112219,16 +112219,6 @@
   <channel id="US: CINE CLUB">
     <display-name>US: CINE CLUB</display-name>
   </channel>
-  <programme channel="US: CINE CLUB" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>CINE CLUB</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: CINE CLUB" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>CINE CLUB</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: CINE CLUB" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>CINE CLUB</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -112379,19 +112369,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: CINE CLUB" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>CINE CLUB</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: CINE CLUB" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>CINE CLUB</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: CINE PRO BET+">
     <display-name>US: CINE PRO BET+</display-name>
   </channel>
-  <programme channel="US: CINE PRO BET+" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>CINE PRO BET+</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: CINE PRO BET+" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>CINE PRO BET+</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: CINE PRO BET+" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>CINE PRO BET+</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -112538,6 +112528,16 @@
     <category>Movies</category>
   </programme>
   <programme channel="US: CINE PRO BET+" start="20261212020000 +0000" stop="20261212080000 +0000">
+    <title>CINE PRO BET+</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: CINE PRO BET+" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>CINE PRO BET+</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: CINE PRO BET+" start="20261212140000 +0000" stop="20261212200000 +0000">
     <title>CINE PRO BET+</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
@@ -117258,16 +117258,6 @@
   <channel id="US: MOREMAX HD">
     <display-name>US: MOREMAX HD</display-name>
   </channel>
-  <programme channel="US: MOREMAX HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>MOREMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: MOREMAX HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>MOREMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: MOREMAX HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>MOREMAX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -117418,19 +117408,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: MOREMAX HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>MOREMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: MOREMAX HD" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>MOREMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: MOVIEMAX HD">
     <display-name>US: MOVIEMAX HD</display-name>
   </channel>
-  <programme channel="US: MOVIEMAX HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>MOVIEMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: MOVIEMAX HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>MOVIEMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: MOVIEMAX HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>MOVIEMAX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -117581,19 +117571,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: MOVIEMAX HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>MOVIEMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: MOVIEMAX HD" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>MOVIEMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: OUTERMAX HD">
     <display-name>US: OUTERMAX HD</display-name>
   </channel>
-  <programme channel="US: OUTERMAX HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>OUTERMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: OUTERMAX HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>OUTERMAX</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: OUTERMAX HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>OUTERMAX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -117740,6 +117730,16 @@
     <category>Movies</category>
   </programme>
   <programme channel="US: OUTERMAX HD" start="20261212020000 +0000" stop="20261212080000 +0000">
+    <title>OUTERMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: OUTERMAX HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>OUTERMAX</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: OUTERMAX HD" start="20261212140000 +0000" stop="20261212200000 +0000">
     <title>OUTERMAX</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
@@ -181343,16 +181343,6 @@
   <channel id="US: 24/7 UGLY BETTY HD">
     <display-name>US: 24/7 UGLY BETTY HD</display-name>
   </channel>
-  <programme channel="US: 24/7 UGLY BETTY HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>24/7 UGLY BETTY</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: 24/7 UGLY BETTY HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>24/7 UGLY BETTY</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: 24/7 UGLY BETTY HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>24/7 UGLY BETTY</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -181503,19 +181493,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: 24/7 UGLY BETTY HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>24/7 UGLY BETTY</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: 24/7 UGLY BETTY HD" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>24/7 UGLY BETTY</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: 24/7 THE O.C. 4K">
     <display-name>US: 24/7 THE O.C. 4K</display-name>
   </channel>
-  <programme channel="US: 24/7 THE O.C. 4K" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>24/7 THE O.C.</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: 24/7 THE O.C. 4K" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>24/7 THE O.C.</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: 24/7 THE O.C. 4K" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>24/7 THE O.C.</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -181666,19 +181656,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: 24/7 THE O.C. 4K" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>24/7 THE O.C.</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: 24/7 THE O.C. 4K" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>24/7 THE O.C.</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: 24/7 SCRUBS HD">
     <display-name>US: 24/7 SCRUBS HD</display-name>
   </channel>
-  <programme channel="US: 24/7 SCRUBS HD" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>24/7 SCRUBS</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: 24/7 SCRUBS HD" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>24/7 SCRUBS</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: 24/7 SCRUBS HD" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>24/7 SCRUBS</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -181829,19 +181819,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: 24/7 SCRUBS HD" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>24/7 SCRUBS</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: 24/7 SCRUBS HD" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>24/7 SCRUBS</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: 24/7 ONE TREE HILL 4K">
     <display-name>US: 24/7 ONE TREE HILL 4K</display-name>
   </channel>
-  <programme channel="US: 24/7 ONE TREE HILL 4K" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>24/7 ONE TREE HILL</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: 24/7 ONE TREE HILL 4K" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>24/7 ONE TREE HILL</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: 24/7 ONE TREE HILL 4K" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>24/7 ONE TREE HILL</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -181992,19 +181982,19 @@
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
   </programme>
+  <programme channel="US: 24/7 ONE TREE HILL 4K" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>24/7 ONE TREE HILL</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: 24/7 ONE TREE HILL 4K" start="20261212140000 +0000" stop="20261212200000 +0000">
+    <title>24/7 ONE TREE HILL</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
   <channel id="US: 24/7 MIDSOMER MURDERS 4K">
     <display-name>US: 24/7 MIDSOMER MURDERS 4K</display-name>
   </channel>
-  <programme channel="US: 24/7 MIDSOMER MURDERS 4K" start="20261204080000 +0000" stop="20261204140000 +0000">
-    <title>24/7 MIDSOMER MURDERS</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
-  <programme channel="US: 24/7 MIDSOMER MURDERS 4K" start="20261204140000 +0000" stop="20261204200000 +0000">
-    <title>24/7 MIDSOMER MURDERS</title>
-    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
-    <category>Movies</category>
-  </programme>
   <programme channel="US: 24/7 MIDSOMER MURDERS 4K" start="20261204200000 +0000" stop="20261205020000 +0000">
     <title>24/7 MIDSOMER MURDERS</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
@@ -182151,6 +182141,16 @@
     <category>Movies</category>
   </programme>
   <programme channel="US: 24/7 MIDSOMER MURDERS 4K" start="20261212020000 +0000" stop="20261212080000 +0000">
+    <title>24/7 MIDSOMER MURDERS</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: 24/7 MIDSOMER MURDERS 4K" start="20261212080000 +0000" stop="20261212140000 +0000">
+    <title>24/7 MIDSOMER MURDERS</title>
+    <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme channel="US: 24/7 MIDSOMER MURDERS 4K" start="20261212140000 +0000" stop="20261212200000 +0000">
     <title>24/7 MIDSOMER MURDERS</title>
     <desc>Channel placeholder: no reliable public programme-level schedule was found for this provider stream.</desc>
     <category>Movies</category>
