@@ -1,6 +1,6 @@
 {
-  "source_channels": 181,
-  "normalized_channels": 181,
-  "programmes_written": 6140,
+  "source_channels": 277,
+  "normalized_channels": 277,
+  "programmes_written": 13350,
   "source_epg": "https://raw.githubusercontent.com/BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml"
 }
