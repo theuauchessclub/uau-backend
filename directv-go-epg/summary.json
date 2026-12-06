@@ -3,7 +3,7 @@
   "matched_channels": 271,
   "unmatched_channels": 41,
   "match_rate_percent": 86.9,
-  "programmes_written": 24699,
+  "programmes_written": 24720,
   "source_status": [
     {
       "source": "us2",
@@ -21,43 +21,43 @@
       "source": "usent",
       "ok": true,
       "channels": 130,
-      "programmes": 14418
+      "programmes": 14453
     },
     {
       "source": "tubi",
       "ok": true,
-      "channels": 277,
-      "programmes": 13350
+      "channels": 182,
+      "programmes": 9285
     },
     {
       "source": "prime",
       "ok": true,
-      "channels": 641,
-      "programmes": 48439
+      "channels": 646,
+      "programmes": 48419
     },
     {
       "source": "pluto",
       "ok": true,
       "channels": 458,
-      "programmes": 9306
+      "programmes": 8846
     },
     {
       "source": "samsung",
       "ok": true,
       "channels": 593,
-      "programmes": 5017
+      "programmes": 4991
     },
     {
       "source": "plex",
       "ok": true,
       "channels": 699,
-      "programmes": 16499
+      "programmes": 16514
     },
     {
       "source": "roku",
       "ok": true,
-      "channels": 736,
-      "programmes": 67401
+      "channels": 734,
+      "programmes": 67245
     }
   ]
 }
