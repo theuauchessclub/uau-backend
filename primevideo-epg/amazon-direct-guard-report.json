@@ -1,6 +1,19 @@
 {
-  "amazon_channels_before": 0,
-  "amazon_channels_kept_for_safe_merge": 0,
-  "amazon_channels_removed_from_fuzzy_merge": 0,
-  "removed": []
+  "amazon_channels_before": 33,
+  "amazon_channels_kept_for_safe_merge": 21,
+  "amazon_channels_removed_from_fuzzy_merge": 12,
+  "removed": [
+    "Bounce TV",
+    "Christmas Plus",
+    "EarthXtra",
+    "FOX Local New York",
+    "Fox 17",
+    "Fox Justice",
+    "Great American Rom Coms",
+    "Iowa PBS (PBS KDIN)",
+    "James Bond 007",
+    "Telemundo Suroeste",
+    "Top Gear UK",
+    "WHO by Peacock"
+  ]
 }
