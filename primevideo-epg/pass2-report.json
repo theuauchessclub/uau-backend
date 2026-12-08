@@ -1,266 +1,65 @@
 {
   "collector": {
     "source": "Prime Video public Live TV pages (Pass 2B pagination crawl)",
-    "collected_at": "2026-12-07T03:20:18.870115-05:00",
+    "collected_at": "2026-12-07T21:06:06.082464-05:00",
     "seed_url": "https://www.primevideo.com/livetv?tr=us&language=en_US",
     "http_ok": true,
-    "pages_fetched": 40,
-    "pagination_links_discovered": 1136,
-    "channel_images_found": 772,
-    "channels_with_schedule": 33,
-    "programmes": 78,
+    "pages_fetched": 4,
+    "pagination_links_discovered": 3,
+    "channel_images_found": 119,
+    "channels_with_schedule": 12,
+    "programmes": 84,
     "channels": [
-      "ABC7 Los Angeles",
-      "ABC7 New York",
-      "Acorn TV Mysteries",
-      "Bloomberg Originals",
-      "Bounce TV",
-      "CBS News Los Angeles",
-      "CBS News New York",
-      "CNN Originals",
-      "Christmas Plus",
-      "ET",
-      "EarthXtra",
-      "FOX Local New York",
-      "FOX Soul",
-      "Fox 17",
-      "Fox Justice",
-      "Fox Weather",
-      "Great American Rom Coms",
-      "ION",
-      "ION Mystery",
-      "Iowa PBS (PBS KDIN)",
-      "James Bond 007",
-      "Moviesphere by Lionsgate",
-      "NBC 4 Los Angeles News",
-      "NBC 4 New York News",
-      "REELZ Famous and Infamous",
-      "Showtime",
-      "Telemundo Noticias California",
-      "Telemundo Noticias Florida",
-      "Telemundo Noticias Noreste",
-      "Telemundo Noticias Texas",
-      "Telemundo Suroeste",
-      "Top Gear UK",
-      "WHO by Peacock"
+      "NBC Boston News",
+      "NBC Chicago News",
+      "NBC LA News",
+      "NBC New York News",
+      "NBC News Now",
+      "NBC Philadelphia News",
+      "NBC South Florida News",
+      "NBC Sports on Peacock",
+      "Premier League TV",
+      "SNL Vault",
+      "Scripps News",
+      "WRAL by Peacock"
     ],
     "page_urls": [
       "https://www.primevideo.com/livetv?tr=us&language=en_US",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjUKDGxpbmVhckZpbHRlchIlCiNhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWFsbHoAggEGMABQAHAA&ref_=atv_hm_liv_LR4f4b5f_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjgKDGxpbmVhckZpbHRlchIoCiZhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLW1vdmllc3oAggEGMABQAHAA&ref_=atv_hm_liv_LR9d1a7d_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXRydWVfY3JpbWV6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR92d726_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjYKDGxpbmVhckZpbHRlchImCiRhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLW5ld3N6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR755354_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWxvY2FsX25ld3N6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LRdfd53c_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjkKDGxpbmVhckZpbHRlchIpCidhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWhvbGlkYXl6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR1e85fb_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjoKDGxpbmVhckZpbHRlchIqCihhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXR2X3Nob3dzegCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LR952e9d_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWkEKDGxpbmVhckZpbHRlchIxCi9hbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWNyZWF0b3JzLWhlYWRlcnoAggEGMABQAHAA&ref_=atv_hm_liv_LR48c33d_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjgKDGxpbmVhckZpbHRlchIoCiZhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXNwb3J0c3oAggEGMABQAHAA&ref_=atv_hm_liv_LR75133e_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjcKDGxpbmVhckZpbHRlchInCiVhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWRyYW1hegCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LRb3af3d_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjkKDGxpbmVhckZpbHRlchIpCidhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXJlYWxpdHl6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LRbf0eee_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWRheXRpbWVfdHZ6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LRc32a51_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjgKDGxpbmVhckZpbHRlchIoCiZhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWNvbWVkeXoAggEGMABQAHAA&ref_=atv_hm_liv_LR9d7c1f_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjYKDGxpbmVhckZpbHRlchImCiRhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWZvb2R6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LRba37fc_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjoKDGxpbmVhckZpbHRlchIqCihhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWhvbWVfZGl5egCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LRea17d8_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjcKDGxpbmVhckZpbHRlchInCiVhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLW11c2ljegCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LR5fc755_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWj8KDGxpbmVhckZpbHRlchIvCi1hbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWxlYXJuX2V4cGxvcmV6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LRad2e3b_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWj8KDGxpbmVhckZpbHRlchIvCi1hbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXNjaS1maV9ob3Jyb3J6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR641d5a_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWj8KDGxpbmVhckZpbHRlchIvCi1hbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWVudGVydGFpbm1lbnR6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR7b6004_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWdhbWVfc2hvd3N6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR0a64aa_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWNsYXNzaWNfdHZ6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LRcef113_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWkMKDGxpbmVhckZpbHRlchIzCjFhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLW91dGRvb3JfYWR2ZW50dXJlegCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LRdf1933_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWF1dG9tb3RpdmV6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR1661d7_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjoKDGxpbmVhckZpbHRlchIqCihhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXdlc3Rlcm5zegCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LRf987bf_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjgKDGxpbmVhckZpbHRlchIoCiZhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWZhbWlseXoAggEGMABQAHAA&ref_=atv_hm_liv_LRd39d40_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWj4KDGxpbmVhckZpbHRlchIuCixhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWFuaW1lX2dhbWluZ3oAggEGMABQAHAA&ref_=atv_hm_liv_LR375370_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWkMKDGxpbmVhckZpbHRlchIzCjFhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWZhaXRoX2luc3BpcmF0aW9uegCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LRea433e_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWVuX2VzcGFub2x6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR0922f3_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjsKDGxpbmVhckZpbHRlchIrCilhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXN1YnNjcmliZXoAggEGMABQAHAA&ref_=atv_hm_liv_LRd40aee_slct",
-      "https://www.primevideo.com/livetv?serviceToken=v0_Cl0KJDdjYzVlMmZjLWY4NjUtNDIyNy04YWU0LWI4ZTIwNTNiNjg3MhC4y9v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBXZwYWdlGAAyBmNlbnRlckAqSiRlN2ZiZDI5ZC0xZGVlLTRjNjktODE4Ni0xYzQxMmFjMWU3ZTFSCExSNGY0YjVmWjUKDGxpbmVhckZpbHRlchIlCiNhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWFsbGpWeyJyc2lwU3RhdGVJZCI6IlJTSVBhOTVlODRhODFjYWJlMjQ5MmZmMGVhMjQ5MDg3ODk1YmZiNTQxZTQ5MzA3NmVjMDkwNTk4YjBlN2YyY2I3MmU0In16tgIqKjI6TFIzQUUwNEU5ODk1OUIjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUkUyMDkzNEUzRUVBNCMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSQzYwRjdCNzRGNjMzIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFIyNkQ5NkZFMTBGMjYjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUjlGNkFBN0JBQTFFOSMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSQ0YyODM1QTRCM0YzIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFI4NUQzM0QyNzAxODEjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTTAHggEGMABQAHAA&ref_=atv_hm_nxt_2&startIndex=13&tr=us&targetId=V2%3D4AEA6u69gYPeuYe-toZwYWdlSWSIcGFnZVR5cGWMY29sbGVjdGlvbklkiHdpZGdldElkjo5zd2lmdElkVmVyc2lvbt6UioRsaXZli4Rob21ljA-ND46CVjI%3D&pageSize=14&page=2",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjUKDGxpbmVhckZpbHRlchIlCiNhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWFsbHoAggEGMABQAHAA&ref_=atv_hm_liv_LR4f4b5f_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjgKDGxpbmVhckZpbHRlchIoCiZhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLW1vdmllc3oAggEGMABQAHAA&ref_=atv_hm_liv_LR9d1a7d_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXRydWVfY3JpbWV6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR92d726_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjYKDGxpbmVhckZpbHRlchImCiRhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLW5ld3N6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR755354_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjwKDGxpbmVhckZpbHRlchIsCiphbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWxvY2FsX25ld3N6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LRdfd53c_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjkKDGxpbmVhckZpbHRlchIpCidhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWhvbGlkYXl6AIIBBjAAUABwAA%3D%3D&ref_=atv_hm_liv_LR1e85fb_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjoKDGxpbmVhckZpbHRlchIqCihhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXR2X3Nob3dzegCCAQYwAFAAcAA%3D&ref_=atv_hm_liv_LR952e9d_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWkEKDGxpbmVhckZpbHRlchIxCi9hbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWNyZWF0b3JzLWhlYWRlcnoAggEGMABQAHAA&ref_=atv_hm_liv_LR48c33d_slct",
-      "https://www.primevideo.com/livetv?tr=us&serviceToken=v0_Cl0KJGEzNmI1ZjYxLWU5OGEtNGM5Yi1hYmMyLTFiOGI2MDQwODQ2NhCg09v8pDQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBmZpbHRlchgBIgRob21lKgRsaXZlWjgKDGxpbmVhckZpbHRlchIoCiZhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLXNwb3J0c3oAggEGMABQAHAA&ref_=atv_hm_liv_LR75133e_slct"
+      "https://www.primevideo.com/livetv?ref_=atv_hm_nxt_2&startIndex=13&tr=us&serviceToken=v0_Cl0KJDdiZTJiNWYwLTZjMjgtNDBkNS1iMDg3LTZiNGRhNGI3ZDhlYxCwzZqbpTQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBXZwYWdlGAAyBmNlbnRlckAqSiRhNWNkNzBiNS1lMmFjLTRmMGEtYmIxMC1kYzk5MGQ1ZDQyYTVSCExSNGY0YjVmWjUKDGxpbmVhckZpbHRlchIlCiNhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWFsbGpWeyJyc2lwU3RhdGVJZCI6IlJTSVA5NmY4YTUyZGY1ODY0ZTVhNTNjY2E1NmE5NzNlMTMyMGZiNTQxZTQ5MzA3NmVjMDkwNTk4YjBlN2YyY2I3MmU0In16tgIqKjI6TFIzQUUwNEU5ODk1OUIjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUkUyMDkzNEUzRUVBNCMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSQzYwRjdCNzRGNjMzIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFIyNkQ5NkZFMTBGMjYjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUjlGNkFBN0JBQTFFOSMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSQ0YyODM1QTRCM0YzIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFI4NUQzM0QyNzAxODEjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTTAHggEGMABQAHAA&targetId=V2%3D4AEA6u69gYPeuYe-toZwYWdlSWSIcGFnZVR5cGWMY29sbGVjdGlvbklkiHdpZGdldElkjo5zd2lmdElkVmVyc2lvbt6UioRsaXZli4Rob21ljA-ND46CVjI%3D&pageSize=14&page=2",
+      "https://www.primevideo.com/livetv?tr=us&page=3&serviceToken=v0_Cl0KJDZlOTkxMmFiLTc3ZDYtNDlkOS05Y2VkLTEyOTI2MGVmZTM4YxCY1ZqbpTQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBXZwYWdlGAAyBmNlbnRlckAqSiRhNWNkNzBiNS1lMmFjLTRmMGEtYmIxMC1kYzk5MGQ1ZDQyYTVSCExSNGY0YjVmWjUKDGxpbmVhckZpbHRlchIlCiNhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWFsbGpWeyJyc2lwU3RhdGVJZCI6IlJTSVA5NmY4YTUyZGY1ODY0ZTVhNTNjY2E1NmE5NzNlMTMyMGZiNTQxZTQ5MzA3NmVjMDkwNTk4YjBlN2YyY2I3MmU0In16jgMqKjI6TFJENTk1QjUwODc4RTYjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUjBEQTQyMDRCNjFENiMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSRDlGNzBDMzcyNUFCIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFJBQTJENUZDN0JFMTMjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUkY3OTkzNDI3NUNGOCMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSM0MwNkUwM0NDOERFIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFI0RTk4RUU2NjJGQTEjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUjEzM0E2Qzc4NzlERCMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSRDgyRTNBNThBRkE4IyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0wEIIBBjAAUABwAA%3D%3D&targetId=V2%3D4AEA6u69gYPeuYe-toZwYWdlSWSIcGFnZVR5cGWMY29sbGVjdGlvbklkiHdpZGdldElkjo5zd2lmdElkVmVyc2lvbt6UioRsaXZli4Rob21ljA-ND46CVjI%3D&pageSize=14&ref_=atv_hm_nxt_3&startIndex=27",
+      "https://www.primevideo.com/livetv?tr=us&targetId=V2%3D4AEA6u69gYPeuYe-toZwYWdlSWSIcGFnZVR5cGWMY29sbGVjdGlvbklkiHdpZGdldElkjo5zd2lmdElkVmVyc2lvbt6UioRsaXZli4Rob21ljA-ND46CVjI%3D&serviceToken=v0_Cl0KJDhjMmE1NjllLWFjN2QtNDc3Yy04Yzk5LWRkZDI1ZWRhNTgxMRCA3ZqbpTQaLExpNitvL2dzaDBoR0NjVGdhVGdLTHptYkF6dHpuZ29zb2VJMDZ6YWhmZEk9IAESBXZwYWdlGAAyBmNlbnRlckAqSiRhNWNkNzBiNS1lMmFjLTRmMGEtYmIxMC1kYzk5MGQ1ZDQyYTVSCExSNGY0YjVmWjUKDGxpbmVhckZpbHRlchIlCiNhbXpuMS1wdi1saW5lYXItbGl2ZV90YWItZmlsdGVyLWFsbGpWeyJyc2lwU3RhdGVJZCI6IlJTSVA5NmY4YTUyZGY1ODY0ZTVhNTNjY2E1NmE5NzNlMTMyMGZiNTQxZTQ5MzA3NmVjMDkwNTk4YjBlN2YyY2I3MmU0In16jgMqKjI6TFI2RjVGMEFCQURCNUYjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUkU5QTlGQUY3MjgyNSMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSODVBNkRGQ0M4QUJDIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFI2MzgzODRFRUEwQzYjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUkY0ODk5NDgxM0JDRCMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSMkJERDdGRjMzODJDIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0qKjI6TFJCNTVGRDdCRDdCRjgjI01aUVdHWkxVTVZTRUdZTFNONTJYR1pMTSoqMjpMUkFFNURBRTYyQTRBMiMjTVpRV0daTFVNVlNFR1lMU041MlhHWkxNKioyOkxSQUUzRTJENUEyMkNCIyNNWlFXR1pMVU1WU0VHWUxTTjUyWEdaTE0wGYIBBjAAUABwAA%3D%3D&pageSize=14&ref_=atv_hm_nxt_4&page=4&startIndex=41"
     ],
     "errors": []
   },
-  "direct_matches": 21,
-  "direct_programmes": 52,
-  "new_channel_declarations": 17,
+  "direct_matches": 3,
+  "direct_programmes": 21,
+  "new_channel_declarations": 2,
   "rejected_amazon_channels": [],
   "matches": [
     {
-      "amazon_id": "amazon::ABC7 Los Angeles",
-      "amazon_name": "ABC7 Los Angeles",
-      "target": "PRIME: ABC7 LOS ANGELES RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::ABC7 New York",
-      "amazon_name": "ABC7 New York",
-      "target": "PRIME: ABC7 NEW YORK RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::Acorn TV Mysteries",
-      "amazon_name": "Acorn TV Mysteries",
-      "target": "PRIME: ACORN TV MYSTERIES RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::Bloomberg Originals",
-      "amazon_name": "Bloomberg Originals",
-      "target": "PRIME: BLOOMBERG ORIGINALS RAW",
+      "amazon_id": "amazon::NBC News Now",
+      "amazon_name": "NBC News Now",
+      "target": "PRIME: NBC NEWS NOW RAW",
       "score": 100.0,
       "method": "amazon-fuzzy",
-      "programmes": 2
+      "programmes": 7
     },
     {
-      "amazon_id": "amazon::CBS News Los Angeles",
-      "amazon_name": "CBS News Los Angeles",
-      "target": "PRIME: CBS NEWS LOS ANGELES RAW",
+      "amazon_id": "amazon::SNL Vault",
+      "amazon_name": "SNL Vault",
+      "target": "PRIME: SNL VAULT RAW",
       "score": 100.0,
       "method": "amazon-exact",
-      "programmes": 3
+      "programmes": 7
     },
     {
-      "amazon_id": "amazon::CBS News New York",
-      "amazon_name": "CBS News New York",
-      "target": "PRIME: CBS NEWS NEW YORK RAW",
+      "amazon_id": "amazon::Scripps News",
+      "amazon_name": "Scripps News",
+      "target": "PRIME: SCRIPPS NEWS RAW",
       "score": 100.0,
       "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::CNN Originals",
-      "amazon_name": "CNN Originals",
-      "target": "PRIME: CNN ORIGINALS RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::ET",
-      "amazon_name": "ET",
-      "target": "PRIME: ET RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::FOX Soul",
-      "amazon_name": "FOX Soul",
-      "target": "PRIME: FOX SOUL RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::Fox Weather",
-      "amazon_name": "Fox Weather",
-      "target": "PRIME: FOX WEATHER RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::ION",
-      "amazon_name": "ION",
-      "target": "PRIME: ION RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::ION Mystery",
-      "amazon_name": "ION Mystery",
-      "target": "PRIME: ION MYSTERY RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::Moviesphere by Lionsgate",
-      "amazon_name": "Moviesphere by Lionsgate",
-      "target": "PRIME: MOVIESPHERE BY LIONSGATE RAW",
-      "score": 100.0,
-      "method": "amazon-fuzzy",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::NBC 4 Los Angeles News",
-      "amazon_name": "NBC 4 Los Angeles News",
-      "target": "PRIME: NBC 4 LOS ANGELES NEWS RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::NBC 4 New York News",
-      "amazon_name": "NBC 4 New York News",
-      "target": "PRIME: NBC 4 NEW YORK NEWS RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::REELZ Famous and Infamous",
-      "amazon_name": "REELZ Famous and Infamous",
-      "target": "PRIME: REELZ FAMOUS AND INFAMOUS RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::Showtime",
-      "amazon_name": "Showtime",
-      "target": "PRIME: SHOWTIME RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 2
-    },
-    {
-      "amazon_id": "amazon::Telemundo Noticias California",
-      "amazon_name": "Telemundo Noticias California",
-      "target": "PRIME: TELEMUNDO NOTICIAS CALIFORNIA RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::Telemundo Noticias Florida",
-      "amazon_name": "Telemundo Noticias Florida",
-      "target": "PRIME: TELEMUNDO NOTICIAS FLORIDA RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::Telemundo Noticias Noreste",
-      "amazon_name": "Telemundo Noticias Noreste",
-      "target": "PRIME: TELEMUNDO NOTICIAS NORESTE RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
-    },
-    {
-      "amazon_id": "amazon::Telemundo Noticias Texas",
-      "amazon_name": "Telemundo Noticias Texas",
-      "target": "PRIME: TELEMUNDO NOTICIAS TEXAS RAW",
-      "score": 100.0,
-      "method": "amazon-exact",
-      "programmes": 3
+      "programmes": 7
     }
   ],
-  "combined_match_rate_percent": 19.6
+  "combined_match_rate_percent": 18.1
 }
