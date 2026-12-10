@@ -1,22 +1,22 @@
 {
-  "starting_unmatched": 805,
-  "candidate_names_loaded": 12239,
-  "provisional_matches": 506,
-  "new_matches_with_programmes": 489,
-  "remaining_unmatched": 309,
-  "combined_match_rate_percent": 63.5,
-  "programmes_added": 27891,
+  "starting_unmatched": 832,
+  "candidate_names_loaded": 12241,
+  "provisional_matches": 519,
+  "new_matches_with_programmes": 502,
+  "remaining_unmatched": 323,
+  "combined_match_rate_percent": 62.3,
+  "programmes_added": 28311,
   "source_programmes": {
-    "pluto": 2322,
-    "samsung": 1113,
-    "roku": 9319,
-    "plex_mjh": 1693,
+    "pluto": 2478,
+    "samsung": 1098,
+    "roku": 9722,
+    "plex_mjh": 1666,
     "canada": 4516,
-    "uk": 1815,
+    "uk": 1811,
     "whaletv": 0,
     "fanduel": 172,
-    "rakuten": 3372,
-    "australia": 3403,
+    "rakuten": 3420,
+    "australia": 3262,
     "distro": 0,
     "tbnplus": 166
   },
@@ -55,7 +55,7 @@
       "source": "uk",
       "ok": true,
       "candidate_names": 974,
-      "bytes": 2841042
+      "bytes": 2883243
     },
     {
       "source": "canada",
@@ -73,31 +73,31 @@
       "source": "mexico",
       "ok": true,
       "candidate_names": 350,
-      "bytes": 397977
+      "bytes": 405824
     },
     {
       "source": "pluto",
       "ok": true,
       "candidate_names": 916,
-      "bytes": 993673
+      "bytes": 984171
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 530005
+      "bytes": 513248
     },
     {
       "source": "roku",
       "ok": true,
-      "candidate_names": 1470,
-      "bytes": 3382602
+      "candidate_names": 1472,
+      "bytes": 3446862
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1398,
-      "bytes": 1273345
+      "bytes": 1263288
     }
   ],
   "matches": [
@@ -192,12 +192,32 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: ABC7 NEW YORK RAW",
+      "base_name": "ABC7 NEW YORK",
+      "stream_id": "",
+      "source": "roku",
+      "epg_id": "65f1e34427ef5d61a2db61cb9a2819d0",
+      "source_display": "ABC7 New York",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: ACCORDING TO JIM RAW",
       "base_name": "ACCORDING TO JIM",
       "stream_id": "",
       "source": "samsung",
       "epg_id": "US4100028ZF",
       "source_display": "According to Jim",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: ACORN TV MYSTERIES RAW",
+      "base_name": "ACORN TV MYSTERIES",
+      "stream_id": "",
+      "source": "samsung",
+      "epg_id": "US35000201T",
+      "source_display": "Acorn TV Mysteries",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -502,6 +522,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: BLOOMBERG ORIGINALS RAW",
+      "base_name": "BLOOMBERG ORIGINALS",
+      "stream_id": "",
+      "source": "samsung",
+      "epg_id": "USAJ30000041W",
+      "source_display": "Bloomberg Originals",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: BLOOMBERG TV+ RAW",
       "base_name": "BLOOMBERG TV+",
       "stream_id": "",
@@ -672,12 +702,32 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: CBS NEWS LOS ANGELES RAW",
+      "base_name": "CBS NEWS LOS ANGELES",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "5dc9b875e280c80009a8a44a",
+      "source_display": "CBS News Los Angeles",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: CBS NEWS MINNESOTA RAW",
       "base_name": "CBS NEWS MINNESOTA",
       "stream_id": "",
       "source": "pluto",
       "epg_id": "5eb1b0bf2240d8000732a09c",
       "source_display": "CBS News Minnesota",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: CBS NEWS NEW YORK RAW",
+      "base_name": "CBS NEWS NEW YORK",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "5dc9b8223687ff000936ed79",
+      "source_display": "CBS News New York",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -798,6 +848,16 @@
       "source": "pluto",
       "epg_id": "5421f71da6af422839419cb3",
       "source_display": "CNN HEADLINES",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: CNN ORIGINALS RAW",
+      "base_name": "CNN ORIGINALS",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "66e0b4536ad04d0008fff4b2",
+      "source_display": "CNN Originals",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -1122,6 +1182,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: ET RAW",
+      "base_name": "ET",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "5dc0c78281eddb0009a02d5e",
+      "source_display": "ET",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: EXTREME EXPEDITIONS RAW",
       "base_name": "EXTREME EXPEDITIONS",
       "stream_id": "",
@@ -1298,6 +1368,16 @@
       "source": "pluto",
       "epg_id": "5bb1af6a268cae539bcedb0a",
       "source_display": "Forensic Files",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: FOX WEATHER RAW",
+      "base_name": "FOX WEATHER",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "640a68880e884c0009979cc2",
+      "source_display": "FOX Weather",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -1678,6 +1758,16 @@
       "source": "roku",
       "epg_id": "d4a795f8590d54218069b495d273ac5a",
       "source_display": "Inside Edition",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: ION RAW",
+      "base_name": "ION",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "65453f30085df200085883d8",
+      "source_display": "ION",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -2172,6 +2262,26 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: NBC 4 LOS ANGELES NEWS RAW",
+      "base_name": "NBC 4 LOS ANGELES NEWS",
+      "stream_id": "",
+      "source": "roku",
+      "epg_id": "7a725b0bd4935ce7bbbd18bdd3e4b5d7",
+      "source_display": "NBC 4 Los Angeles News",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: NBC 4 NEW YORK NEWS RAW",
+      "base_name": "NBC 4 NEW YORK NEWS",
+      "stream_id": "",
+      "source": "roku",
+      "epg_id": "f389d9e365a5526b93b076fbb73a8160",
+      "source_display": "NBC 4 New York News",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: NBC 4 WASHINGTON NEWS RAW",
       "base_name": "NBC 4 WASHINGTON NEWS",
       "stream_id": "",
@@ -2238,16 +2348,6 @@
       "source": "samsung",
       "epg_id": "USBB40000028E",
       "source_display": "NBC LX Home",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: NBC NEWS NOW RAW",
-      "base_name": "NBC NEWS NOW",
-      "stream_id": "",
-      "source": "australia",
-      "epg_id": "NBCNEWSNOW.au",
-      "source_display": "NBC NEWS NOW",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -2542,6 +2642,16 @@
       "method": "pass3-fuzzy"
     },
     {
+      "name": "PRIME: REELZ FAMOUS AND INFAMOUS RAW",
+      "base_name": "REELZ FAMOUS AND INFAMOUS",
+      "stream_id": "",
+      "source": "samsung",
+      "epg_id": "USBB3200001MG",
+      "source_display": "REELZ Famous & Infamous",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: RIFFTRAX RAW",
       "base_name": "RIFFTRAX",
       "stream_id": "",
@@ -2658,16 +2768,6 @@
       "source": "roku",
       "epg_id": "aea5e7ccd9a35a4abd9193147fb4d593",
       "source_display": "Slightly Off IFC",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: SNL VAULT RAW",
-      "base_name": "SNL VAULT",
-      "stream_id": "",
-      "source": "samsung",
-      "epg_id": "US1800012MT",
-      "source_display": "SNL Vault",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -2848,6 +2948,16 @@
       "source": "plex_mjh",
       "epg_id": "6a1610bebdf296985fd95603-6478acb5c83f56da796f166f",
       "source_display": "Telemundo al Dia",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: TELEMUNDO NOTICIAS CALIFORNIA RAW",
+      "base_name": "TELEMUNDO NOTICIAS CALIFORNIA",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "65790feacbd0d60008fac87a",
+      "source_display": "Telemundo Noticias California",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -4102,6 +4212,16 @@
       "method": "pass3-fuzzy"
     },
     {
+      "name": "PRIME: BLOOMBERG ORIGINALS RAW",
+      "base_name": "BLOOMBERG ORIGINALS",
+      "stream_id": "",
+      "source": "plex_mjh",
+      "epg_id": "6a1610bebdf296985fd95603-68fafe0dae4af1c7478fbeec",
+      "source_display": "Bloomberg Originals",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: BLOOMBERG TV+ RAW",
       "base_name": "BLOOMBERG TV+",
       "stream_id": "",
@@ -4342,6 +4462,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: MOVIESPHERE BY LIONSGATE RAW",
+      "base_name": "MOVIESPHERE BY LIONSGATE",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "645e7828e1979c00087b75b4",
+      "source_display": "MovieSphere by Lionsgate",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: MR BEAN ANIMATED RAW",
       "base_name": "MR BEAN ANIMATED",
       "stream_id": "",
@@ -4388,16 +4518,6 @@
       "source": "samsung",
       "epg_id": "USBC3900018K6",
       "source_display": "MyTime Movie Network",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: NBC NEWS NOW RAW",
-      "base_name": "NBC NEWS NOW",
-      "stream_id": "",
-      "source": "pluto",
-      "epg_id": "5df97894467dfa00091c873c",
-      "source_display": "NBC News NOW",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -4682,6 +4802,16 @@
       "method": "pass3-fuzzy"
     },
     {
+      "name": "PRIME: BLOOMBERG ORIGINALS RAW",
+      "base_name": "BLOOMBERG ORIGINALS",
+      "stream_id": "",
+      "source": "rakuten",
+      "epg_id": "DE:.Bloomberg.Originals.be",
+      "source_display": "DE: Bloomberg Originals",
+      "score": 95.0,
+      "method": "pass3-fuzzy"
+    },
+    {
       "name": "PRIME: BLOOMBERG TV+ RAW",
       "base_name": "BLOOMBERG TV+",
       "stream_id": "",
@@ -4832,6 +4962,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: MOVIESPHERE BY LIONSGATE RAW",
+      "base_name": "MOVIESPHERE BY LIONSGATE",
+      "stream_id": "",
+      "source": "roku",
+      "epg_id": "e1192d17771c5a059930192d439957ee",
+      "source_display": "MOVIESPHERE by Lionsgate",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: MYTIME MOVIE NETWORK RAW",
       "base_name": "MYTIME MOVIE NETWORK",
       "stream_id": "",
@@ -4848,16 +4988,6 @@
       "source": "pluto",
       "epg_id": "5da0c85bd2c9c10009370984",
       "source_display": "Naruto",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: NBC NEWS NOW RAW",
-      "base_name": "NBC NEWS NOW",
-      "stream_id": "",
-      "source": "samsung",
-      "epg_id": "USBB2200014DK",
-      "source_display": "NBC News NOW",
       "score": 100.0,
       "method": "pass3-exact"
     },
