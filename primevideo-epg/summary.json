@@ -3,7 +3,7 @@
   "channels_matched": 643,
   "channels_unmatched": 312,
   "match_rate_percent": 67.3,
-  "programmes_written": 48520,
+  "programmes_written": 48778,
   "source_status": [
     {
       "source": "us2",
@@ -17,7 +17,7 @@
     },
     {
       "source": "sports",
-      "ids": 299,
+      "ids": 297,
       "ok": true
     },
     {
@@ -34,25 +34,25 @@
   "source_programmes": {
     "us2": 11340,
     "locals": 6675,
-    "plex": 2431,
-    "amazon_direct": 75,
-    "pass3_pluto": 2490,
-    "pass3_samsung": 1052,
+    "plex": 2404,
+    "amazon_direct": 0,
+    "pass3_pluto": 2505,
+    "pass3_samsung": 1077,
     "pass3_roku": 9792,
-    "pass3_plex_mjh": 1679,
-    "pass3_canada": 4337,
+    "pass3_plex_mjh": 1690,
+    "pass3_canada": 4326,
     "pass3_uk": 1831,
     "pass3_whaletv": 0,
     "pass3_fanduel": 206,
-    "pass3_rakuten": 3381,
-    "pass3_australia": 3200,
+    "pass3_rakuten": 3329,
+    "pass3_australia": 3434,
     "pass3_distro": 0,
-    "pass3_tbnplus": 163
+    "pass3_tbnplus": 169
   },
-  "amazon_direct_channels": 3,
-  "amazon_direct_programmes": 75,
-  "pass3_new_channels": 502,
-  "pass3_programmes": 28131,
+  "amazon_direct_channels": 0,
+  "amazon_direct_programmes": 0,
+  "pass3_new_channels": 506,
+  "pass3_programmes": 28359,
   "catalog_entries_total": 1032,
   "catalog_unique_channels": 955,
   "duplicate_catalog_entries": 77,
