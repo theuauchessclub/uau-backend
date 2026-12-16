@@ -1,16 +1,16 @@
 {
-  "starting_unmatched": 827,
-  "candidate_names_loaded": 12283,
-  "provisional_matches": 519,
-  "new_matches_with_programmes": 502,
-  "remaining_unmatched": 318,
-  "combined_match_rate_percent": 62.8,
-  "programmes_added": 28265,
+  "starting_unmatched": 832,
+  "candidate_names_loaded": 12277,
+  "provisional_matches": 520,
+  "new_matches_with_programmes": 503,
+  "remaining_unmatched": 322,
+  "combined_match_rate_percent": 62.4,
+  "programmes_added": 30032,
   "source_programmes": {
-    "pluto": 2465,
-    "samsung": 1066,
-    "roku": 9758,
-    "plex_mjh": 1747,
+    "pluto": 2502,
+    "samsung": 1091,
+    "roku": 9756,
+    "plex_mjh": 3454,
     "canada": 4323,
     "uk": 1844,
     "whaletv": 0,
@@ -79,25 +79,25 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 928,
-      "bytes": 1006584
+      "bytes": 1005225
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 520595
+      "bytes": 517376
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1490,
-      "bytes": 3451854
+      "bytes": 3495823
     },
     {
       "source": "plex_mjh",
       "ok": true,
-      "candidate_names": 1410,
-      "bytes": 1299938
+      "candidate_names": 1404,
+      "bytes": 2208150
     }
   ],
   "matches": [
@@ -1378,6 +1378,16 @@
       "source": "pluto",
       "epg_id": "5bb1af6a268cae539bcedb0a",
       "source_display": "Forensic Files",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: FOX WEATHER RAW",
+      "base_name": "FOX WEATHER",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "640a68880e884c0009979cc2",
+      "source_display": "FOX Weather",
       "score": 100.0,
       "method": "pass3-exact"
     },
