@@ -406260,546 +406260,20 @@
   </programme>
   <channel id="US: KTLA LOS ANGELES HD">
     <display-name>US: KTLA LOS ANGELES HD</display-name>
-    <icon src="http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dshm.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&amp;h=270" />
   </channel>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217060000 +0000" stop="20261217064500 +0000">
-    <title lang="en">KTLA 5 News at 10</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2005</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217064500 +0000" stop="20261217070000 +0000">
-    <title lang="en">KTLA 5 Sports Final</title>
-    <date>2015</date>
-    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217070000 +0000" stop="20261217073500 +0000">
-    <title lang="en">KTLA 5 News at 11</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2014</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217073500 +0000" stop="20261217080500 +0000">
-    <title lang="en">Friends</title>
-    <sub-title lang="en">The One After Joey &amp; Rachel Kiss</sub-title>
-    <desc lang="en">In Barbados, Monica, Chandler and Phoebe eavesdrop on their friends' passionate encounters; Monica styles her hair to look like a blowfish; Phoebe and Mike rekindle their romance.</desc>
-    <credits>
-      <actor>Jennifer Aniston</actor>
-      <actor>Courteney Cox Arquette</actor>
-      <actor>Lisa Kudrow</actor>
-    </credits>
-    <date>2003</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S10 E1</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Medierådet">
-      <value>A</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>7 år</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217080500 +0000" stop="20261217083500 +0000">
-    <title lang="en">Friends</title>
-    <sub-title lang="en">The One Where Ross Is Fine</sub-title>
-    <desc lang="en">Ross drinks too much alcohol at dinner with Rachel, Joey and Charlie; Frank Jr. (Giovanni Ribisi) cannot cope with his precocious triplets.</desc>
-    <credits>
-      <actor>Jennifer Aniston</actor>
-      <actor>Courteney Cox Arquette</actor>
-      <actor>Lisa Kudrow</actor>
-    </credits>
-    <date>2003</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S10 E2</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Medierådet">
-      <value>A</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Medietilsynet">
-      <value>7 år</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217083500 +0000" stop="20261217090500 +0000">
-    <title lang="en">The Big Bang Theory</title>
-    <sub-title lang="en">The Bath Item Gift Hypothesis</sub-title>
-    <desc lang="en">Penny starts dating Leonard's handsome colleague; Leonard and his friends are tortured by Sheldon's obsession with gift-giving etiquette.</desc>
-    <credits>
-      <actor>Johnny Galecki</actor>
-      <actor>Jim Parsons</actor>
-      <actor>Kaley Cuoco</actor>
-      <director>Mark Cendrowski</director>
-    </credits>
-    <date>2008</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E11</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>ATP</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217090500 +0000" stop="20261217093500 +0000">
-    <title lang="en">The Big Bang Theory</title>
-    <sub-title lang="en">The Benefactor Factor</sub-title>
-    <desc lang="en">A wealthy donor makes Leonard question what he is willing to do for science.</desc>
-    <credits>
-      <actor>Johnny Galecki</actor>
-      <actor>Jim Parsons</actor>
-      <actor>Kaley Cuoco</actor>
-      <director>Mark Cendrowski</director>
-    </credits>
-    <date>2011</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E15</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>12</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>ATP</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217093500 +0000" stop="20261217100500 +0000">
-    <title lang="en">Two and a Half Men</title>
-    <sub-title lang="en">Who's Vod Kanockers?</sub-title>
-    <desc lang="en">Charlie tells Alan the truth about his breakup with Mia; a famous neighbor (Steven Tyler) causes trouble.</desc>
-    <credits>
-      <actor>Charlie Sheen</actor>
-      <actor>Jon Cryer</actor>
-      <actor>Angus T. Jones</actor>
-      <director>Gary Halvorson</director>
-    </credits>
-    <date>2006</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7895721_b_h10_af.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E2</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K7</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>12</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>6</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>ATP</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217100500 +0000" stop="20261217103500 +0000">
-    <title lang="en">Scrabble</title>
-    <desc lang="en">Wordsmiths battle it out playing a series of addictive, word-based games to win points and add words to a giant Scrabble board in the center of the set.</desc>
-    <credits>
-      <actor>Craig Ferguson</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793079_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E13</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217103500 +0000" stop="20261217110500 +0000">
-    <title lang="en">Trivial Pursuit</title>
-    <desc lang="en">Contestants compete on a giant version of the iconic game board, battling it out over a range of play-along question categories to win wedges and beat each other to the center.</desc>
-    <credits>
-      <actor>LeVar Burton</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793119_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E73</episode-num>
-    <premiere lang="en" />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217110500 +0000" stop="20261217113000 +0000">
-    <title lang="en">Police 24/7</title>
-    <desc lang="en">A raw, unfiltered look into the world of sheriff and police departments across the United States as they serve and protect at all costs.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Crime</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E25</episode-num>
-    <previously-shown />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217113000 +0000" stop="20261217120000 +0000">
-    <title lang="en">Judy Justice</title>
-    <sub-title lang="en">Washed Up Friendship; Time to Pay the Toll</sub-title>
-    <desc lang="en">A woman asks a friend to buy and install a washer/dryer in her home but refuses to pay him despite her continued use of the appliances; a woman purchases a used car from a friend, she leaves hundreds of toll charges in her wake.</desc>
-    <credits>
-      <actor>Judy Sheindlin</actor>
-      <actor>Kevin Rasco</actor>
-      <actor>Whitney Kumar</actor>
-      <director>Randy Douthit</director>
-    </credits>
-    <date>2022</date>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Law</category>
-    <icon src="http://dtil.tmsimg.com/assets/p20641302_b_h10_af.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E17</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217120000 +0000" stop="20261217123000 +0000">
-    <title lang="en">KTLA 5 Morning News at 4</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2012</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9458469_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217123000 +0000" stop="20261217130000 +0000">
-    <title lang="en">KTLA 5 Morning News at 4:30</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3514986_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217130000 +0000" stop="20261217140000 +0000">
-    <title lang="en">KTLA 5 Morning News at 5</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2008</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755461_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217140000 +0000" stop="20261217150000 +0000">
-    <title lang="en">KTLA 5 Morning News at 6</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2008</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217150000 +0000" stop="20261217170000 +0000">
-    <title lang="en">KTLA 5 Morning News at 7</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>1995</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217170000 +0000" stop="20261217180000 +0000">
-    <title lang="en">KTLA 5 Morning News at 9</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2008</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217180000 +0000" stop="20261217190000 +0000">
-    <title lang="en">KTLA 5 Morning News at 10</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217190000 +0000" stop="20261217200000 +0000">
-    <title lang="en">KTLA 5 Morning News at 11</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2018</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15468956_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217200000 +0000" stop="20261217210000 +0000">
-    <title lang="en">KTLA 5 News at Noon</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2020</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18702368_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217210000 +0000" stop="20261217220000 +0000">
-    <title lang="en">KTLA 5 News at 1</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3514976_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217220000 +0000" stop="20261217230000 +0000">
-    <title lang="en">Off the Clock</title>
-    <desc lang="en">Chris Schauble, Megan Henderson and Henry DiCarlo give viewers their take on the tech trends, superhero news, healthy headlines and more; they show their favorite Southern California spots while discovering more.</desc>
-    <date>2021</date>
-    <category lang="en">Community</category>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p20569224_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261217230000 +0000" stop="20261218000000 +0000">
-    <title lang="en">KTLA 5 News at 3</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2015</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11371685_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218000000 +0000" stop="20261218010000 +0000">
-    <title lang="en">KTLA 5 News at 4</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2018</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15020116_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218010000 +0000" stop="20261218020000 +0000">
-    <title lang="en">KTLA 5 News at 5</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7835394_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218020000 +0000" stop="20261218023000 +0000">
-    <title lang="en">KTLA 5 News at 6</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218023000 +0000" stop="20261218030000 +0000">
-    <title lang="en">KTLA 5 News at 6:30</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755462_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218030000 +0000" stop="20261218033000 +0000">
-    <title lang="en">KTLA 5 News at 7</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2018</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15921240_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218033000 +0000" stop="20261218040000 +0000">
-    <title lang="en">L.A. Unscripted</title>
-    <desc lang="en">Join KTLA Entertainment Reporter Dayna Devon and friends as they discuss the unique and fun lifestyles of the Los Angeles area.</desc>
-    <date>2020</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218040000 +0000" stop="20261218050000 +0000">
-    <title lang="en">Masters of Illusion: Christmas Magic</title>
-    <desc lang="en">Magicians perform holiday magic.</desc>
-    <date>2026</date>
-    <category lang="en">Holiday</category>
-    <category lang="en">Special</category>
-    <category lang="en">Variety</category>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34790074_b_h8_ac.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261218050000 +0000" stop="20261218060000 +0000">
-    <title lang="en">The Light of Christmas With the Tabernacle Choir</title>
-    <desc lang="en">Featuring the classic sounds of Christmas performed by the world-famous Tabernacle Choir, alongside special guest stars Kristin Chenoweth, Neal McDonough, Megan Hilty and Michael Maliakel.</desc>
-    <credits>
-      <actor>Mormon Tabernacle Choir</actor>
-      <actor>Kristin Chenoweth</actor>
-      <actor>Neal McDonough</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Holiday</category>
-    <category lang="en">Special</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34485784_b_h8_ac.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218060000 +0000" stop="20261218064500 +0000">
     <title lang="en">KTLA 5 News at 10</title>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2005</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218064500 +0000" stop="20261218070000 +0000">
     <title lang="en">KTLA 5 Sports Final</title>
     <date>2015</date>
-    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218070000 +0000" stop="20261218073500 +0000">
@@ -406807,7 +406281,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2014</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218073500 +0000" stop="20261218080500 +0000">
@@ -406822,7 +406296,7 @@
     <date>2003</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S10 E3</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -406871,7 +406345,7 @@
     <date>2003</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S10 E4</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -406918,7 +406392,7 @@
     <date>2009</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S2 E12</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -406968,7 +406442,7 @@
     <date>2011</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S4 E16</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407021,7 +406495,7 @@
     <date>2006</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7895721_b_h10_af.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7895721_b_h10_af.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S4 E3</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407064,7 +406538,7 @@
     <date>2026</date>
     <category lang="en">Series</category>
     <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793079_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p33793079_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E14</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407083,7 +406557,7 @@
     <date>2026</date>
     <category lang="en">Series</category>
     <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793119_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p33793119_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E74</episode-num>
     <premiere lang="en" />
     <rating system="USA Parental Rating">
@@ -407100,7 +406574,7 @@
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Crime</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E27</episode-num>
     <previously-shown />
   </programme>
@@ -407118,7 +406592,7 @@
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
     <category lang="en">Law</category>
-    <icon src="http://dtil.tmsimg.com/assets/p20641302_b_h10_af.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p20641302_b_h10_af.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S2 E13</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407136,7 +406610,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2012</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9458469_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p9458469_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218123000 +0000" stop="20261218130000 +0000">
@@ -407144,7 +406618,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3514986_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p3514986_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218130000 +0000" stop="20261218140000 +0000">
@@ -407152,7 +406626,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2008</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755461_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755461_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218140000 +0000" stop="20261218150000 +0000">
@@ -407160,7 +406634,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2008</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218150000 +0000" stop="20261218170000 +0000">
@@ -407168,7 +406642,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>1995</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218170000 +0000" stop="20261218180000 +0000">
@@ -407176,7 +406650,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2008</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218180000 +0000" stop="20261218190000 +0000">
@@ -407184,7 +406658,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2017</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218190000 +0000" stop="20261218200000 +0000">
@@ -407192,7 +406666,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2018</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15468956_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p15468956_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218200000 +0000" stop="20261218210000 +0000">
@@ -407200,7 +406674,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2020</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18702368_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p18702368_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218210000 +0000" stop="20261218220000 +0000">
@@ -407208,7 +406682,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3514976_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p3514976_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218220000 +0000" stop="20261218230000 +0000">
@@ -407217,7 +406691,7 @@
     <date>2021</date>
     <category lang="en">Community</category>
     <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p20569224_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p20569224_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261218230000 +0000" stop="20261219000000 +0000">
@@ -407225,7 +406699,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2015</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11371685_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p11371685_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219000000 +0000" stop="20261219010000 +0000">
@@ -407233,7 +406707,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2018</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15020116_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p15020116_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219010000 +0000" stop="20261219020000 +0000">
@@ -407241,7 +406715,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7835394_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7835394_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219020000 +0000" stop="20261219023000 +0000">
@@ -407249,7 +406723,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219023000 +0000" stop="20261219030000 +0000">
@@ -407257,7 +406731,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755462_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755462_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219030000 +0000" stop="20261219033000 +0000">
@@ -407265,7 +406739,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2018</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15921240_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p15921240_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219033000 +0000" stop="20261219040000 +0000">
@@ -407273,7 +406747,7 @@
     <desc lang="en">Join KTLA Entertainment Reporter Dayna Devon and friends as they discuss the unique and fun lifestyles of the Los Angeles area.</desc>
     <date>2020</date>
     <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219040000 +0000" stop="20261219060000 +0000">
@@ -407289,7 +406763,7 @@
     <category lang="en">Special</category>
     <category lang="en">Parade</category>
     <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34485801_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p34485801_b_h8_ac.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
     <rating system="USA Parental Rating">
       <value>TVPG</value>
@@ -407303,13 +406777,13 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2005</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219064500 +0000" stop="20261219070000 +0000">
     <title lang="en">KTLA 5 Sports Final</title>
     <date>2015</date>
-    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219070000 +0000" stop="20261219073500 +0000">
@@ -407317,7 +406791,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2014</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219073500 +0000" stop="20261219080500 +0000">
@@ -407332,7 +406806,7 @@
     <date>2003</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S10 E5</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407378,7 +406852,7 @@
     <date>2003</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S10 E6</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407425,7 +406899,7 @@
     <date>2009</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S2 E13</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407475,7 +406949,7 @@
     <date>2011</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S4 E17</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407528,7 +407002,7 @@
     <date>2006</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7895721_b_h10_af.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7895721_b_h10_af.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S4 E4</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407571,7 +407045,7 @@
     <date>2026</date>
     <category lang="en">Series</category>
     <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793079_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p33793079_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E15</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407590,7 +407064,7 @@
     <date>2026</date>
     <category lang="en">Series</category>
     <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793119_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p33793119_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E75</episode-num>
     <premiere lang="en" />
     <rating system="USA Parental Rating">
@@ -407604,14 +407078,14 @@
     <title lang="en">The Aging Brain</title>
     <desc lang="en">Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
     <category lang="en">Consumer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p30127108_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p30127108_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219113100 +0000" stop="20261219120000 +0000">
     <title lang="en">Operation Smile</title>
     <desc lang="en">Transforming lives and bringing smiles to children around the world.</desc>
     <category lang="en">Consumer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p19033352_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p19033352_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219120000 +0000" stop="20261219123000 +0000">
@@ -407624,7 +407098,7 @@
     <category lang="en">Fashion</category>
     <category lang="en">Health</category>
     <category lang="en">Interview</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31352998_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p31352998_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219123000 +0000" stop="20261219133000 +0000">
@@ -407637,7 +407111,7 @@
     <category lang="en">Holiday</category>
     <category lang="en">Special</category>
     <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p264376_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p264376_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219133000 +0000" stop="20261219140000 +0000">
@@ -407648,7 +407122,7 @@
     </credits>
     <date>2018</date>
     <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15960347_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p15960347_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
     <rating system="USA Parental Rating">
       <value>TVG</value>
@@ -407665,7 +407139,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2008</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219150000 +0000" stop="20261219170000 +0000">
@@ -407673,7 +407147,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>1995</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219170000 +0000" stop="20261219180000 +0000">
@@ -407681,7 +407155,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2008</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219180000 +0000" stop="20261219183000 +0000">
@@ -407689,15 +407163,15 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2017</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219183000 +0000" stop="20261219203000 +0000">
     <title lang="en">Live: College Basketball</title>
-    <desc lang="en">From the KFC Yum! Center in Louisville, Ky.</desc>
+    <desc lang="en">The Eastern Michigan Eagles (7-4) face the Louisville Cardinals (8-4) at KFC Yum! Center in an NCAA basketball game. Eastern Michigan defeated Central Michigan 67-44, while Louisville defeated Long Island 73-57 to end a three-game skid.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003V3J68.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/GNLZZGG003V3J68.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219203000 +0000" stop="20261219223000 +0000">
@@ -407705,7 +407179,7 @@
     <desc lang="en">The UNLV Rebels play against the SMU Mustangs at Mortgage Matchup Center in a regular-season NCAA game. UNLV enters at 6-5 after falling 72-66 to Washington State, while 10-2 SMU arrives on a four-game win streak in the Hall of Fame Series.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003ZRF1M.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/GNLZZGG003ZRF1M.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261219223000 +0000" stop="20261219230000 +0000">
@@ -407721,7 +407195,7 @@
     <date>2004</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7895741_b_h8_ae.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7895741_b_h8_ae.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E13</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407765,7 +407239,7 @@
     <date>2008</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S2 E3</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407815,7 +407289,7 @@
     <date>2008</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S2 E4</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407864,7 +407338,7 @@
     <date>1995</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892576_b_h11_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7892576_b_h11_ab.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E18</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407906,7 +407380,7 @@
     <desc lang="en">Join KTLA Entertainment Reporter Dayna Devon and friends as they discuss the unique and fun lifestyles of the Los Angeles area.</desc>
     <date>2020</date>
     <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220010000 +0000" stop="20261220020000 +0000">
@@ -407914,7 +407388,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2024</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p28641441_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p28641441_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220020000 +0000" stop="20261220023000 +0000">
@@ -407922,7 +407396,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220023000 +0000" stop="20261220030000 +0000">
@@ -407930,7 +407404,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3525645_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p3525645_b_h10_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220030000 +0000" stop="20261220033000 +0000">
@@ -407938,7 +407412,7 @@
     <desc lang="en">Join KTLA Entertainment Reporter Dayna Devon and friends as they discuss the unique and fun lifestyles of the Los Angeles area.</desc>
     <date>2020</date>
     <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220033000 +0000" stop="20261220040000 +0000">
@@ -407953,7 +407427,7 @@
     <date>1998</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892578_b_h10_ap.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7892578_b_h10_ap.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S5 E4</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -407999,7 +407473,7 @@
     <category lang="en">Holiday</category>
     <category lang="en">Music</category>
     <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18988019_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p18988019_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
     <rating system="USA Parental Rating">
       <value>TVPG</value>
@@ -408016,13 +407490,13 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2005</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220064500 +0000" stop="20261220070000 +0000">
     <title lang="en">KTLA 5 Sports Final</title>
     <date>2015</date>
-    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220070000 +0000" stop="20261220073500 +0000">
@@ -408030,13 +407504,13 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2014</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220073500 +0000" stop="20261220080500 +0000">
     <title lang="en">KTLA 5 Sports Final</title>
     <date>2015</date>
-    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220080500 +0000" stop="20261220083500 +0000">
@@ -408044,7 +407518,7 @@
     <desc lang="en">Player interviews; discussing matchups.</desc>
     <date>2004</date>
     <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p510996_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p510996_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
     <rating system="USA Parental Rating">
       <value>TVPG</value>
@@ -408066,7 +407540,7 @@
     <date>2017</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14215412_b_h8_ad.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p14215412_b_h8_ad.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S11 E5</episode-num>
     <previously-shown />
     <rating system="Australian Classification Board">
@@ -408116,7 +407590,7 @@
     <date>2017</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14215412_b_h8_ad.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p14215412_b_h8_ad.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S11 E6</episode-num>
     <previously-shown />
     <rating system="Australian Classification Board">
@@ -408160,7 +407634,7 @@
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Crime</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E21</episode-num>
     <previously-shown />
   </programme>
@@ -408171,7 +407645,7 @@
     <category lang="en">Health</category>
     <category lang="en">House/garden</category>
     <category lang="en">Self improvement</category>
-    <icon src="http://dtil.tmsimg.com/assets/p30220270_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p30220270_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220103200 +0000" stop="20261220110000 +0000">
@@ -408180,7 +407654,7 @@
     <category lang="en">Consumer</category>
     <category lang="en">Shopping</category>
     <category lang="en">Variety</category>
-    <icon src="http://dtil.tmsimg.com/assets/p459763_b_h8_bq.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p459763_b_h8_bq.jpg?w=960&amp;h=540" />
     <previously-shown />
     <rating system="USA Parental Rating">
       <value>TVG</value>
@@ -408208,7 +407682,7 @@
     <title lang="en">The Aging Brain</title>
     <desc lang="en">Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
     <category lang="en">Consumer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p30127108_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p30127108_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220120000 +0000" stop="20261220130000 +0000">
@@ -408218,7 +407692,7 @@
     <category lang="en">Health</category>
     <category lang="en">House/garden</category>
     <category lang="en">Self improvement</category>
-    <icon src="http://dtil.tmsimg.com/assets/p30220270_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p30220270_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220130000 +0000" stop="20261220133000 +0000">
@@ -408228,7 +407702,7 @@
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Crime</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E23</episode-num>
     <previously-shown />
   </programme>
@@ -408236,7 +407710,7 @@
     <title lang="en">Inside California Politics</title>
     <date>2020</date>
     <category lang="en">Politics</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18676983_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p18676983_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220140000 +0000" stop="20261220150000 +0000">
@@ -408244,7 +407718,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2008</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220150000 +0000" stop="20261220170000 +0000">
@@ -408252,7 +407726,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>1995</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220170000 +0000" stop="20261220180000 +0000">
@@ -408260,7 +407734,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2008</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220180000 +0000" stop="20261220190000 +0000">
@@ -408268,7 +407742,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2017</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220190000 +0000" stop="20261220200000 +0000">
@@ -408279,7 +407753,7 @@
     </credits>
     <date>1979</date>
     <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32199893_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p32199893_b_h10_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
     <rating system="Canadian Parental Rating">
       <value>G</value>
@@ -408302,14 +407776,14 @@
     <desc lang="en">It's my desire that through Jesus Christ, you will know real life!</desc>
     <date>2021</date>
     <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p20273513_b_h11_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p20273513_b_h11_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220203000 +0000" stop="20261220210000 +0000">
     <title lang="en">Operation Smile</title>
     <desc lang="en">Transforming lives and bringing smiles to children around the world.</desc>
     <category lang="en">Consumer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p19033352_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p19033352_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220210000 +0000" stop="20261220213000 +0000">
@@ -408319,14 +407793,14 @@
     <category lang="en">Consumer</category>
     <category lang="en">Medical</category>
     <category lang="en">Health</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11217971_b_h8_ac.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p11217971_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">Lung Cancer from Asbestos?</title>
     <desc lang="en">Diagnosed with Mesothelioma or Lung Cancer after exposure to asbestos. Call Weitz and Luxenberg.</desc>
     <category lang="en">Consumer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34012806_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p34012806_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261220220000 +0000" stop="20261220223000 +0000">
@@ -408342,7 +407816,7 @@
     <category lang="en">Animals</category>
     <category lang="en">Educational</category>
     <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S3 E5</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -408368,7 +407842,7 @@
     <category lang="en">Animals</category>
     <category lang="en">Educational</category>
     <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S3 E4</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -408394,7 +407868,7 @@
     <category lang="en">Animals</category>
     <category lang="en">Educational</category>
     <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S3 E1</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -408419,7 +407893,7 @@
     <category lang="en">Animals</category>
     <category lang="en">Educational</category>
     <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S11 E10</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -408445,7 +407919,7 @@
     <category lang="en">Animals</category>
     <category lang="en">Educational</category>
     <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S3 E9</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -408471,7 +407945,7 @@
     <date>2008</date>
     <category lang="en">Series</category>
     <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S2 E7</episode-num>
     <previously-shown />
     <rating system="USA Parental Rating">
@@ -408513,7 +407987,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7835394_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7835394_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261221020000 +0000" stop="20261221023000 +0000">
@@ -408521,7 +407995,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261221023000 +0000" stop="20261221030000 +0000">
@@ -408529,7 +408003,7 @@
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <date>2009</date>
     <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755462_b_h8_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p755462_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261221030000 +0000" stop="20261221033000 +0000">
@@ -408540,7 +408014,7 @@
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Crime</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32746171_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p32746171_b_h8_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S1 E26</episode-num>
     <premiere lang="en" />
     <rating system="USA Parental Rating">
@@ -408564,7 +408038,7 @@
     <category lang="en">Family</category>
     <category lang="en">Fantasy</category>
     <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p5095_v_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dshm.tmsimg.com/assets/p5095_v_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
     <rating system="Motion Picture Association">
       <value>G</value>
@@ -408629,6 +408103,342 @@
     <star-rating system="TMS">
       <value>8.0/10</value>
     </star-rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221060000 +0000" stop="20261221064500 +0000">
+    <title lang="en">KTLA 5 News at 10</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2005</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221064500 +0000" stop="20261221070000 +0000">
+    <title lang="en">KTLA 5 Sports Final</title>
+    <date>2015</date>
+    <icon src="http://dshm.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221070000 +0000" stop="20261221073500 +0000">
+    <title lang="en">KTLA 5 News at 11</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2014</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221073500 +0000" stop="20261221080500 +0000">
+    <title lang="en">KTLA 5 Sports Final</title>
+    <date>2015</date>
+    <icon src="http://dshm.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221080500 +0000" stop="20261221090500 +0000">
+    <title lang="en">Raiders Gameday</title>
+    <category lang="en">Football</category>
+    <category lang="en">Classic Sport Event</category>
+    <icon src="http://dshm.tmsimg.com/assets/p11249625_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221090500 +0000" stop="20261221093500 +0000">
+    <title lang="en">In Touch With Dr. Charles Stanley</title>
+    <desc lang="en">Charles Stanley, pastor of the First Baptist Church in Atlanta, shares his insights on Christian faith and enlightens viewers with spiritual motivation.</desc>
+    <credits>
+      <actor>Charles Stanley</actor>
+    </credits>
+    <date>1979</date>
+    <category lang="en">Religious</category>
+    <icon src="http://dshm.tmsimg.com/assets/p32199893_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221093500 +0000" stop="20261221100500 +0000">
+    <title lang="en">Operation Smile</title>
+    <desc lang="en">Transforming lives and bringing smiles to children around the world.</desc>
+    <category lang="en">Consumer</category>
+    <icon src="http://dshm.tmsimg.com/assets/p19033352_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221100500 +0000" stop="20261221110500 +0000">
+    <title lang="en">The Hill Sunday With Chris Stirewalt</title>
+    <desc lang="en">Featuring a variety of politicians and newsmakers discussing the latest political news from the nation's capital.</desc>
+    <credits>
+      <actor>Chris Stirewalt</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p26565107_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221110500 +0000" stop="20261221113000 +0000">
+    <title lang="en">Police 24/7</title>
+    <desc lang="en">A raw, unfiltered look into the world of sheriff and police departments across the United States as they serve and protect at all costs.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Crime</category>
+    <icon src="http://dshm.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E29</episode-num>
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221113000 +0000" stop="20261221120000 +0000">
+    <title lang="en">Judy Justice</title>
+    <sub-title lang="en">Photoshop Fiasco or Social Media Misfortune?</sub-title>
+    <desc lang="en">A woman sues a photographer for using photos from a bartered session to promote his business on social media.</desc>
+    <credits>
+      <actor>Judy Sheindlin</actor>
+      <actor>Kevin Rasco</actor>
+      <actor>Whitney Kumar</actor>
+      <director>Randy Douthit</director>
+    </credits>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Law</category>
+    <icon src="http://dshm.tmsimg.com/assets/p20641302_b_h10_af.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E11</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>0</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221120000 +0000" stop="20261221123000 +0000">
+    <title lang="en">KTLA 5 Morning News at 4</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2012</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p9458469_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221123000 +0000" stop="20261221130000 +0000">
+    <title lang="en">KTLA 5 Morning News at 4:30</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2009</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p3514986_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221130000 +0000" stop="20261221140000 +0000">
+    <title lang="en">KTLA 5 Morning News at 5</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2008</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p755461_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221140000 +0000" stop="20261221150000 +0000">
+    <title lang="en">KTLA 5 Morning News at 6</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2008</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221150000 +0000" stop="20261221170000 +0000">
+    <title lang="en">KTLA 5 Morning News at 7</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>1995</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221170000 +0000" stop="20261221180000 +0000">
+    <title lang="en">KTLA 5 Morning News at 9</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2008</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221180000 +0000" stop="20261221190000 +0000">
+    <title lang="en">KTLA 5 Morning News at 10</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2017</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221190000 +0000" stop="20261221200000 +0000">
+    <title lang="en">KTLA 5 Morning News at 11</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2018</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p15468956_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221200000 +0000" stop="20261221210000 +0000">
+    <title lang="en">KTLA 5 News at Noon</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2020</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p18702368_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221210000 +0000" stop="20261221220000 +0000">
+    <title lang="en">KTLA 5 News at 1</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2009</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p3514976_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221220000 +0000" stop="20261221230000 +0000">
+    <title lang="en">Off the Clock</title>
+    <desc lang="en">Chris Schauble, Megan Henderson and Henry DiCarlo give viewers their take on the tech trends, superhero news, healthy headlines and more; they show their favorite Southern California spots while discovering more.</desc>
+    <date>2021</date>
+    <category lang="en">Community</category>
+    <category lang="en">Entertainment</category>
+    <icon src="http://dshm.tmsimg.com/assets/p20569224_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261221230000 +0000" stop="20261222000000 +0000">
+    <title lang="en">KTLA 5 News at 3</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2015</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p11371685_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261222000000 +0000" stop="20261222010000 +0000">
+    <title lang="en">KTLA 5 News at 4</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2018</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p15020116_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261222010000 +0000" stop="20261222030000 +0000">
+    <title lang="en">Live: College Basketball</title>
+    <desc lang="en">From the Smith Center in Chapel Hill, N.C.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dshm.tmsimg.com/assets/GNLZZGG003V8R60.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261222030000 +0000" stop="20261222033000 +0000">
+    <title lang="en">KTLA 5 News at 7</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2018</date>
+    <category lang="en">News</category>
+    <icon src="http://dshm.tmsimg.com/assets/p15921240_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261222033000 +0000" stop="20261222040000 +0000">
+    <title lang="en">L.A. Unscripted</title>
+    <desc lang="en">Join KTLA Entertainment Reporter Dayna Devon and friends as they discuss the unique and fun lifestyles of the Los Angeles area.</desc>
+    <date>2020</date>
+    <category lang="en">Community</category>
+    <icon src="http://dshm.tmsimg.com/assets/p18725702_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261222040000 +0000" stop="20261222043000 +0000">
+    <title lang="en">Friends</title>
+    <desc lang="en">When you're young and single in the city, your friends are your family. A tight-knit group of friends living in Manhattan -- three girls and three guys -- navigate the complexities of adulthood and rely on the companionship, comfort and support they get from each other to deal with the pressures of life.</desc>
+    <credits>
+      <actor>Jennifer Aniston</actor>
+      <actor>Courteney Cox Arquette</actor>
+      <actor>Lisa Kudrow</actor>
+    </credits>
+    <date>1994</date>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dshm.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>6</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>PG</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261222043000 +0000" stop="20261222050000 +0000">
+    <title lang="en">Friends</title>
+    <desc lang="en">When you're young and single in the city, your friends are your family. A tight-knit group of friends living in Manhattan -- three girls and three guys -- navigate the complexities of adulthood and rely on the companionship, comfort and support they get from each other to deal with the pressures of life.</desc>
+    <credits>
+      <actor>Jennifer Aniston</actor>
+      <actor>Courteney Cox Arquette</actor>
+      <actor>Lisa Kudrow</actor>
+    </credits>
+    <date>1994</date>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dshm.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>6</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>PG</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261222050000 +0000" stop="20261222060000 +0000">
+    <title lang="en">Holiday Lights Spectacular 2026</title>
+    <desc lang="en">Spotlighting homes across America with some of the most dazzling holiday light displays.</desc>
+    <date>2026</date>
+    <category lang="en">Holiday</category>
+    <category lang="en">Special</category>
+    <category lang="en">Community</category>
+    <icon src="http://dshm.tmsimg.com/assets/p34587296_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
   </programme>
   <channel id="US: REAL AMERICA'S VOICE HD">
     <display-name>US: REAL AMERICA'S VOICE HD</display-name>
