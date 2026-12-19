@@ -3,13 +3,13 @@
   "matched_channels": 130,
   "unmatched_channels": 83,
   "match_rate_percent": 61.0,
-  "programmes_written": 14394,
+  "programmes_written": 14327,
   "source_status": [
     {
       "source": "us2",
       "ok": true,
       "channels": 793,
-      "programmes": 82291
+      "programmes": 82122
     },
     {
       "source": "locals",
@@ -26,8 +26,8 @@
     {
       "source": "prime",
       "ok": true,
-      "channels": 628,
-      "programmes": 48588
+      "channels": 643,
+      "programmes": 48340
     }
   ]
 }
