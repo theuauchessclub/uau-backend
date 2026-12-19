@@ -56,8 +56,8 @@ US: GRIT,Grit.us,us2,Grit.us2,98.0,name-exact,97
 US: Game Show Central,,tubi,TUBI:GAME SHOW CENTRAL,99.0,alias-name,92
 US: HALLMARK HD,Hallmark.us,us2,Hallmark.Channel.HD.us2,96.0,name-relaxed,49
 US: HBO COMEDY HD,HBOComedy.us,us2,HBO.Comedy.HD.us2,98.0,name-exact,101
-US: HGTV HD,hgtv.us,prime,PRIME: HGTV RAW,98.0,name-exact,268
-US: HGTV WEST HD,hgtv.us,prime,PRIME: HGTV RAW,96.0,name-relaxed,268
+US: HGTV HD,hgtv.us,prime,PRIME: HGTV RAW,98.0,name-exact,261
+US: HGTV WEST HD,hgtv.us,prime,PRIME: HGTV RAW,96.0,name-relaxed,261
 US: HISTORY HD,HistoryChannel.us,us2,History.HD.us2,98.0,name-exact,98
 US: HLN HD,HLN.us,us2,HLN.HD.us2,98.0,name-exact,181
 US: ID INVESTIGATION DISCOVERY HD,investigationdiscovery.us,us2,Investigation.Discovery.HD.(Pacific).us2,93.9,fuzzy,98
@@ -98,7 +98,7 @@ US: SMITHSONIAN CHANNEL WEST HD,SmithsonianChannel.us,us2,Smithsonian.HD.Network
 US: SYFY HD,Syfy.us,us2,Syfy.HD.us2,98.0,name-exact,74
 US: SYFY WEST HD,Syfy.us,us2,Syfy.HD.us2,96.0,name-relaxed,74
 US: TASTEMADE HD,Tastemade.us,us2,Tastemade.us2,98.0,name-exact,153
-US: TBN,TBN.us,prime,PRIME: TBN RAW,98.0,name-exact,163
+US: TBN,TBN.us,prime,PRIME: TBN RAW,98.0,name-exact,160
 US: TBS HD,,us2,TBS.HD.us2,99.0,alias-name,153
 US: TCM HD,,us2,Turner.Classic.Movies.HD.us2,99.0,alias-name,52
 US: TEEN NICK,,us2,Teen.Nick.us2,98.0,name-exact,216
