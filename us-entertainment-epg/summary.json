@@ -1,9 +1,9 @@
 {
   "catalog_channels": 213,
-  "matched_channels": 130,
-  "unmatched_channels": 83,
-  "match_rate_percent": 61.0,
-  "programmes_written": 14341,
+  "matched_channels": 131,
+  "unmatched_channels": 82,
+  "match_rate_percent": 61.5,
+  "programmes_written": 14455,
   "source_status": [
     {
       "source": "us2",
@@ -26,8 +26,8 @@
     {
       "source": "prime",
       "ok": true,
-      "channels": 646,
-      "programmes": 48336
+      "channels": 644,
+      "programmes": 49997
     }
   ]
 }
