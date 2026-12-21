@@ -3,19 +3,19 @@
   "matched_channels": 131,
   "unmatched_channels": 82,
   "match_rate_percent": 61.5,
-  "programmes_written": 14455,
+  "programmes_written": 14620,
   "source_status": [
     {
       "source": "us2",
       "ok": true,
       "channels": 793,
-      "programmes": 82117
+      "programmes": 82701
     },
     {
       "source": "locals",
       "ok": true,
       "channels": 4471,
-      "programmes": 562027
+      "programmes": 569504
     },
     {
       "source": "tubi",
@@ -26,8 +26,8 @@
     {
       "source": "prime",
       "ok": true,
-      "channels": 647,
-      "programmes": 49975
+      "channels": 644,
+      "programmes": 50058
     }
   ]
 }
