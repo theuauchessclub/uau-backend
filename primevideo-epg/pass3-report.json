@@ -2,17 +2,17 @@
   "starting_unmatched": 832,
   "candidate_names_loaded": 12291,
   "provisional_matches": 520,
-  "new_matches_with_programmes": 504,
-  "remaining_unmatched": 321,
-  "combined_match_rate_percent": 62.4,
-  "programmes_added": 29648,
+  "new_matches_with_programmes": 505,
+  "remaining_unmatched": 320,
+  "combined_match_rate_percent": 62.5,
+  "programmes_added": 29832,
   "source_programmes": {
-    "pluto": 2428,
-    "samsung": 1087,
-    "roku": 9726,
-    "plex_mjh": 3215,
+    "pluto": 2498,
+    "samsung": 1056,
+    "roku": 9867,
+    "plex_mjh": 3217,
     "canada": 4278,
-    "uk": 1861,
+    "uk": 1863,
     "whaletv": 0,
     "fanduel": 184,
     "rakuten": 3466,
@@ -55,7 +55,7 @@
       "source": "uk",
       "ok": true,
       "candidate_names": 974,
-      "bytes": 3075431
+      "bytes": 3062745
     },
     {
       "source": "canada",
@@ -79,25 +79,25 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 932,
-      "bytes": 993862
+      "bytes": 1016425
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 516274
+      "bytes": 509353
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1490,
-      "bytes": 3442620
+      "bytes": 3456198
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1414,
-      "bytes": 2190084
+      "bytes": 2194839
     }
   ],
   "matches": [
@@ -1480,6 +1480,16 @@
       "source_display": "GolfPass",
       "score": 100.0,
       "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: GRANDES PAREJAS RAW",
+      "base_name": "GRANDES PAREJAS",
+      "stream_id": "",
+      "source": "samsung",
+      "epg_id": "USBC2100012EJ",
+      "source_display": "ViX Grandes Parejas",
+      "score": 95.0,
+      "method": "pass3-fuzzy"
     },
     {
       "name": "PRIME: GREAT BRITISH MENU RAW",
