@@ -5,11 +5,11 @@
   "new_matches_with_programmes": 503,
   "remaining_unmatched": 322,
   "combined_match_rate_percent": 62.4,
-  "programmes_added": 29745,
+  "programmes_added": 29817,
   "source_programmes": {
-    "pluto": 2478,
-    "samsung": 1091,
-    "roku": 9850,
+    "pluto": 2529,
+    "samsung": 1086,
+    "roku": 9876,
     "plex_mjh": 3185,
     "canada": 4366,
     "uk": 1843,
@@ -79,25 +79,25 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 932,
-      "bytes": 1000392
+      "bytes": 1014313
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 513253
+      "bytes": 513871
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1498,
-      "bytes": 3453186
+      "bytes": 3493163
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1414,
-      "bytes": 2188028
+      "bytes": 2193302
     }
   ],
   "matches": [
