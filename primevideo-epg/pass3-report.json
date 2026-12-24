@@ -1,22 +1,22 @@
 {
-  "starting_unmatched": 827,
+  "starting_unmatched": 836,
   "candidate_names_loaded": 12299,
-  "provisional_matches": 519,
-  "new_matches_with_programmes": 499,
+  "provisional_matches": 525,
+  "new_matches_with_programmes": 508,
   "remaining_unmatched": 321,
   "combined_match_rate_percent": 62.6,
-  "programmes_added": 27880,
+  "programmes_added": 29679,
   "source_programmes": {
-    "pluto": 2506,
-    "samsung": 1081,
-    "roku": 9870,
-    "plex_mjh": 1644,
+    "pluto": 2512,
+    "samsung": 1108,
+    "roku": 9821,
+    "plex_mjh": 3216,
     "canada": 4255,
     "uk": 1845,
-    "whaletv": 0,
+    "whaletv": 94,
     "fanduel": 192,
     "rakuten": 3182,
-    "australia": 3140,
+    "australia": 3289,
     "distro": 0,
     "tbnplus": 165
   },
@@ -48,8 +48,8 @@
     {
       "source": "whaletv",
       "ok": true,
-      "candidate_names": 278,
-      "bytes": 3805
+      "candidate_names": 276,
+      "bytes": 185206
     },
     {
       "source": "uk",
@@ -79,25 +79,25 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 932,
-      "bytes": 1006678
+      "bytes": 998228
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 513361
+      "bytes": 512098
     },
     {
       "source": "roku",
       "ok": true,
-      "candidate_names": 1498,
-      "bytes": 3483611
+      "candidate_names": 1500,
+      "bytes": 3480612
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1414,
-      "bytes": 1264778
+      "bytes": 2144351
     }
   ],
   "matches": [
@@ -922,6 +922,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: CONFESS BY NOSEY RAW",
+      "base_name": "CONFESS BY NOSEY",
+      "stream_id": "",
+      "source": "whaletv",
+      "epg_id": "Confess.by.Nosey.us",
+      "source_display": "Confess by Nosey",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: CORNER GAS RAW",
       "base_name": "CORNER GAS",
       "stream_id": "",
@@ -1382,6 +1392,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: FOX WEATHER RAW",
+      "base_name": "FOX WEATHER",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "640a68880e884c0009979cc2",
+      "source_display": "FOX Weather",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: FV AMC EN ESPAÑOL US RAW",
       "base_name": "FV AMC EN ESPAÑOL US",
       "stream_id": "",
@@ -1752,6 +1772,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: IN TOUCH + RAW",
+      "base_name": "IN TOUCH +",
+      "stream_id": "",
+      "source": "whaletv",
+      "epg_id": "In.Touch.+.us",
+      "source_display": "In Touch +",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: INSIDE EDITION RAW",
       "base_name": "INSIDE EDITION",
       "stream_id": "",
@@ -1828,6 +1858,16 @@
       "source": "roku",
       "epg_id": "92b50144a69f5862a6d398c478fa6aa0",
       "source_display": "Johnny Carson TV",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: JUDGE NOSEY RAW",
+      "base_name": "JUDGE NOSEY",
+      "stream_id": "",
+      "source": "whaletv",
+      "epg_id": "Judge.Nosey.us",
+      "source_display": "Judge Nosey",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -2352,6 +2392,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: NBC NEWS NOW RAW",
+      "base_name": "NBC NEWS NOW",
+      "stream_id": "",
+      "source": "australia",
+      "epg_id": "NBCNEWSNOW.au",
+      "source_display": "NBC NEWS NOW",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: NESN NATION RAW",
       "base_name": "NESN NATION",
       "stream_id": "",
@@ -2768,6 +2818,16 @@
       "source": "roku",
       "epg_id": "aea5e7ccd9a35a4abd9193147fb4d593",
       "source_display": "Slightly Off IFC",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: SNL VAULT RAW",
+      "base_name": "SNL VAULT",
+      "stream_id": "",
+      "source": "samsung",
+      "epg_id": "US1800012MT",
+      "source_display": "SNL Vault",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -4522,6 +4582,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: NBC NEWS NOW RAW",
+      "base_name": "NBC NEWS NOW",
+      "stream_id": "",
+      "source": "pluto",
+      "epg_id": "5df97894467dfa00091c873c",
+      "source_display": "NBC News NOW",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: PATERNITY COURT RAW",
       "base_name": "PATERNITY COURT",
       "stream_id": "",
@@ -4952,6 +5022,16 @@
       "method": "pass3-exact"
     },
     {
+      "name": "PRIME: LOVE THE PLANET RAW",
+      "base_name": "LOVE THE PLANET",
+      "stream_id": "",
+      "source": "whaletv",
+      "epg_id": "Love.The.Planet.us",
+      "source_display": "Love The Planet",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
       "name": "PRIME: MOVIESPHERE BY LIONSGATE RAW",
       "base_name": "MOVIESPHERE BY LIONSGATE",
       "stream_id": "",
@@ -4978,6 +5058,16 @@
       "source": "pluto",
       "epg_id": "5da0c85bd2c9c10009370984",
       "source_display": "Naruto",
+      "score": 100.0,
+      "method": "pass3-exact"
+    },
+    {
+      "name": "PRIME: NBC NEWS NOW RAW",
+      "base_name": "NBC NEWS NOW",
+      "stream_id": "",
+      "source": "samsung",
+      "epg_id": "USBB2200014DK",
+      "source_display": "NBC News NOW",
       "score": 100.0,
       "method": "pass3-exact"
     },

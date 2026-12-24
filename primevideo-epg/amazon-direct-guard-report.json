@@ -1,32 +1,6 @@
 {
-  "amazon_channels_before": 38,
-  "amazon_channels_kept_for_safe_merge": 13,
-  "amazon_channels_removed_from_fuzzy_merge": 25,
-  "removed": [
-    "Big Ten Network",
-    "FOX Business",
-    "FOX Deportes",
-    "FOX News Channel",
-    "FOX News Talk",
-    "FS1",
-    "FS2",
-    "Fox 10 Xtra",
-    "France24 EN",
-    "France24 ES",
-    "France24 FR",
-    "HBO Drama",
-    "HBO Hits",
-    "HBO Movies",
-    "HuntStream",
-    "KPNX by Peacock",
-    "MLF and Bass Channel",
-    "NBC Boston News",
-    "NBC Chicago News",
-    "NBC LA News",
-    "NBC New York News",
-    "NBC Philadelphia News",
-    "NBC South Florida News",
-    "NBC Sports on Peacock",
-    "Premier League TV"
-  ]
+  "amazon_channels_before": 0,
+  "amazon_channels_kept_for_safe_merge": 0,
+  "amazon_channels_removed_from_fuzzy_merge": 0,
+  "removed": []
 }
