@@ -1,22 +1,22 @@
 {
-  "starting_unmatched": 836,
+  "starting_unmatched": 832,
   "candidate_names_loaded": 12299,
-  "provisional_matches": 525,
-  "new_matches_with_programmes": 508,
+  "provisional_matches": 521,
+  "new_matches_with_programmes": 504,
   "remaining_unmatched": 321,
   "combined_match_rate_percent": 62.6,
-  "programmes_added": 29679,
+  "programmes_added": 29462,
   "source_programmes": {
-    "pluto": 2512,
-    "samsung": 1108,
-    "roku": 9821,
-    "plex_mjh": 3216,
+    "pluto": 2525,
+    "samsung": 1079,
+    "roku": 9770,
+    "plex_mjh": 3217,
     "canada": 4255,
     "uk": 1845,
-    "whaletv": 94,
+    "whaletv": 92,
     "fanduel": 192,
     "rakuten": 3182,
-    "australia": 3289,
+    "australia": 3140,
     "distro": 0,
     "tbnplus": 165
   },
@@ -49,7 +49,7 @@
       "source": "whaletv",
       "ok": true,
       "candidate_names": 276,
-      "bytes": 185206
+      "bytes": 185022
     },
     {
       "source": "uk",
@@ -79,25 +79,25 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 932,
-      "bytes": 998228
+      "bytes": 1009012
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 512098
+      "bytes": 503941
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1500,
-      "bytes": 3480612
+      "bytes": 3507285
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1414,
-      "bytes": 2144351
+      "bytes": 2149232
     }
   ],
   "matches": [
@@ -2392,16 +2392,6 @@
       "method": "pass3-exact"
     },
     {
-      "name": "PRIME: NBC NEWS NOW RAW",
-      "base_name": "NBC NEWS NOW",
-      "stream_id": "",
-      "source": "australia",
-      "epg_id": "NBCNEWSNOW.au",
-      "source_display": "NBC NEWS NOW",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
       "name": "PRIME: NESN NATION RAW",
       "base_name": "NESN NATION",
       "stream_id": "",
@@ -2818,16 +2808,6 @@
       "source": "roku",
       "epg_id": "aea5e7ccd9a35a4abd9193147fb4d593",
       "source_display": "Slightly Off IFC",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: SNL VAULT RAW",
-      "base_name": "SNL VAULT",
-      "stream_id": "",
-      "source": "samsung",
-      "epg_id": "US1800012MT",
-      "source_display": "SNL Vault",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -4582,16 +4562,6 @@
       "method": "pass3-exact"
     },
     {
-      "name": "PRIME: NBC NEWS NOW RAW",
-      "base_name": "NBC NEWS NOW",
-      "stream_id": "",
-      "source": "pluto",
-      "epg_id": "5df97894467dfa00091c873c",
-      "source_display": "NBC News NOW",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
       "name": "PRIME: PATERNITY COURT RAW",
       "base_name": "PATERNITY COURT",
       "stream_id": "",
@@ -5058,16 +5028,6 @@
       "source": "pluto",
       "epg_id": "5da0c85bd2c9c10009370984",
       "source_display": "Naruto",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: NBC NEWS NOW RAW",
-      "base_name": "NBC NEWS NOW",
-      "stream_id": "",
-      "source": "samsung",
-      "epg_id": "USBB2200014DK",
-      "source_display": "NBC News NOW",
       "score": 100.0,
       "method": "pass3-exact"
     },
