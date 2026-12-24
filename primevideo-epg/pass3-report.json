@@ -1,24 +1,24 @@
 {
-  "starting_unmatched": 832,
+  "starting_unmatched": 827,
   "candidate_names_loaded": 12299,
-  "provisional_matches": 520,
-  "new_matches_with_programmes": 503,
-  "remaining_unmatched": 322,
-  "combined_match_rate_percent": 62.4,
-  "programmes_added": 29817,
+  "provisional_matches": 519,
+  "new_matches_with_programmes": 499,
+  "remaining_unmatched": 321,
+  "combined_match_rate_percent": 62.6,
+  "programmes_added": 27880,
   "source_programmes": {
-    "pluto": 2529,
-    "samsung": 1086,
-    "roku": 9876,
-    "plex_mjh": 3185,
-    "canada": 4366,
-    "uk": 1843,
+    "pluto": 2506,
+    "samsung": 1081,
+    "roku": 9870,
+    "plex_mjh": 1644,
+    "canada": 4255,
+    "uk": 1845,
     "whaletv": 0,
-    "fanduel": 172,
-    "rakuten": 3400,
-    "australia": 3197,
+    "fanduel": 192,
+    "rakuten": 3182,
+    "australia": 3140,
     "distro": 0,
-    "tbnplus": 163
+    "tbnplus": 165
   },
   "source_status": [
     {
@@ -31,19 +31,19 @@
       "source": "fanduel",
       "ok": true,
       "candidate_names": 90,
-      "bytes": 102988
+      "bytes": 104323
     },
     {
       "source": "rakuten",
       "ok": true,
       "candidate_names": 3282,
-      "bytes": 9604029
+      "bytes": 9637635
     },
     {
       "source": "tbnplus",
       "ok": true,
       "candidate_names": 34,
-      "bytes": 11807
+      "bytes": 12652
     },
     {
       "source": "whaletv",
@@ -55,49 +55,49 @@
       "source": "uk",
       "ok": true,
       "candidate_names": 974,
-      "bytes": 3039236
+      "bytes": 3032376
     },
     {
       "source": "canada",
       "ok": true,
       "candidate_names": 1392,
-      "bytes": 6296667
+      "bytes": 6315461
     },
     {
       "source": "australia",
       "ok": true,
       "candidate_names": 689,
-      "bytes": 3693897
+      "bytes": 3724716
     },
     {
       "source": "mexico",
       "ok": true,
       "candidate_names": 350,
-      "bytes": 378639
+      "bytes": 387773
     },
     {
       "source": "pluto",
       "ok": true,
       "candidate_names": 932,
-      "bytes": 1014313
+      "bytes": 1006678
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 513871
+      "bytes": 513361
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1498,
-      "bytes": 3493163
+      "bytes": 3483611
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1414,
-      "bytes": 2193302
+      "bytes": 1264778
     }
   ],
   "matches": [
@@ -1306,8 +1306,8 @@
       "base_name": "FIFTH GEAR",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "NO:.Fifth.Gear.be",
-      "source_display": "NO: Fifth Gear",
+      "epg_id": "SE:.Fifth.Gear.be",
+      "source_display": "SE: Fifth Gear",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -1378,16 +1378,6 @@
       "source": "pluto",
       "epg_id": "5bb1af6a268cae539bcedb0a",
       "source_display": "Forensic Files",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: FOX WEATHER RAW",
-      "base_name": "FOX WEATHER",
-      "stream_id": "",
-      "source": "pluto",
-      "epg_id": "640a68880e884c0009979cc2",
-      "source_display": "FOX Weather",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -3566,8 +3556,8 @@
       "base_name": "XENA WARRIOR PRINCESS",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "NO:.Xena:.Warrior.Princess.be",
-      "source_display": "NO: Xena: Warrior Princess",
+      "epg_id": "UK:.Xena:.Warrior.Princess.be",
+      "source_display": "UK: Xena: Warrior Princess",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -3806,8 +3796,8 @@
       "base_name": "CITYTV VANCOUVER",
       "stream_id": "",
       "source": "canada",
-      "epg_id": "Citytv.Vancouver.ca2",
-      "source_display": "Citytv Vancouver",
+      "epg_id": "Citytv.Vancouver.HD.ca2",
+      "source_display": "Citytv Vancouver HD",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -3846,8 +3836,8 @@
       "base_name": "GLOBAL BC",
       "stream_id": "",
       "source": "canada",
-      "epg_id": "Global.BC.HD.ca2",
-      "source_display": "Global BC HD",
+      "epg_id": "Global.BC.ca2",
+      "source_display": "Global BC",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -3856,8 +3846,8 @@
       "base_name": "GLOBAL CALGARY",
       "stream_id": "",
       "source": "canada",
-      "epg_id": "Global.Calgary.HD.ca2",
-      "source_display": "Global Calgary HD",
+      "epg_id": "Global.Calgary.ca2",
+      "source_display": "Global Calgary",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -3886,8 +3876,8 @@
       "base_name": "GLOBAL NEWS CALGARY",
       "stream_id": "",
       "source": "canada",
-      "epg_id": "Global.Calgary.ca2",
-      "source_display": "Global Calgary",
+      "epg_id": "Global.Calgary.HD.ca2",
+      "source_display": "Global Calgary HD",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -3896,8 +3886,8 @@
       "base_name": "GLOBAL NEWS TORONTO",
       "stream_id": "",
       "source": "canada",
-      "epg_id": "Global.Toronto.HD.ca2",
-      "source_display": "Global Toronto HD",
+      "epg_id": "Global.Toronto.ca2",
+      "source_display": "Global Toronto",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4046,8 +4036,8 @@
       "base_name": "SUPER CHANNEL VAULT",
       "stream_id": "",
       "source": "canada",
-      "epg_id": "Super.Channel.Vault.HD.ca2",
-      "source_display": "Super Channel Vault HD",
+      "epg_id": "Super.Channel.Vault.ca2",
+      "source_display": "Super Channel Vault",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -4066,8 +4056,8 @@
       "base_name": "W NETWORK",
       "stream_id": "",
       "source": "canada",
-      "epg_id": "W.Network.ca2",
-      "source_display": "W Network",
+      "epg_id": "W.Network.HD.ca2",
+      "source_display": "W Network HD",
       "score": 100.0,
       "method": "pass3-exact"
     },
@@ -4156,8 +4146,8 @@
       "base_name": "BLOOMBERG TV+",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "ES:.Bloomberg.TV+.be",
-      "source_display": "ES: Bloomberg TV+",
+      "epg_id": "PL:.Bloomberg.TV+.be",
+      "source_display": "PL: Bloomberg TV+",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4206,8 +4196,8 @@
       "base_name": "BIONIC WOMAN",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "DK:.Bionic.Woman.be",
-      "source_display": "DK: Bionic Woman",
+      "epg_id": "FI:.Bionic.Woman.be",
+      "source_display": "FI: Bionic Woman",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4286,8 +4276,8 @@
       "base_name": "DEADLY WOMEN",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "DK:.Deadly.Women.be",
-      "source_display": "DK: Deadly Women",
+      "epg_id": "NL:.Deadly.Women.be",
+      "source_display": "NL: Deadly Women",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4326,8 +4316,8 @@
       "base_name": "EURO CRIME",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "FI:.Euro.Crime.Channel.be",
-      "source_display": "FI: Euro Crime Channel",
+      "epg_id": "DK:.Euro.Crime.Channel.be",
+      "source_display": "DK: Euro Crime Channel",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4356,8 +4346,8 @@
       "base_name": "FIFTH GEAR",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "NL:.Fifth.Gear.be",
-      "source_display": "NL: Fifth Gear",
+      "epg_id": "NO:.Fifth.Gear.be",
+      "source_display": "NO: Fifth Gear",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4426,8 +4416,8 @@
       "base_name": "HOMES UNDER THE HAMMER",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "SE:.Homes.Under.the.Hammer.be",
-      "source_display": "SE: Homes Under the Hammer",
+      "epg_id": "FI:.Homes.Under.the.Hammer.be",
+      "source_display": "FI: Homes Under the Hammer",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4642,16 +4632,6 @@
       "method": "pass3-exact"
     },
     {
-      "name": "PRIME: THE REAL HOUSEWIVES RAW",
-      "base_name": "THE REAL HOUSEWIVES",
-      "stream_id": "",
-      "source": "rakuten",
-      "epg_id": "DE:.The.Real.Housewives.be",
-      "source_display": "DE: The Real Housewives",
-      "score": 95.0,
-      "method": "pass3-fuzzy"
-    },
-    {
       "name": "PRIME: THIS OLD HOUSE RAW",
       "base_name": "THIS OLD HOUSE",
       "stream_id": "",
@@ -4806,8 +4786,8 @@
       "base_name": "BIONIC WOMAN",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "FI:.Bionic.Woman.be",
-      "source_display": "FI: Bionic Woman",
+      "epg_id": "DK:.Bionic.Woman.be",
+      "source_display": "DK: Bionic Woman",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4816,8 +4796,8 @@
       "base_name": "BLOOMBERG ORIGINALS",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "PL:.Bloomberg.Originals.be",
-      "source_display": "PL: Bloomberg Originals",
+      "epg_id": "SE:.Bloomberg.Originals.be",
+      "source_display": "SE: Bloomberg Originals",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -4826,8 +4806,8 @@
       "base_name": "BLOOMBERG TV+",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "FI:.Bloomberg.TV+.be",
-      "source_display": "FI: Bloomberg TV+",
+      "epg_id": "NL:.Bloomberg.TV+.be",
+      "source_display": "NL: Bloomberg TV+",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -5022,16 +5002,6 @@
       "method": "pass3-fuzzy"
     },
     {
-      "name": "PRIME: SPORTDIGITAL DE RAW",
-      "base_name": "SPORTDIGITAL DE",
-      "stream_id": "",
-      "source": "rakuten",
-      "epg_id": "DE:.Sportdigital.Free.be",
-      "source_display": "DE: Sportdigital Free",
-      "score": 95.0,
-      "method": "pass3-fuzzy"
-    },
-    {
       "name": "PRIME: STINGRAY CLASSICA RAW",
       "base_name": "STINGRAY CLASSICA",
       "stream_id": "",
@@ -5046,18 +5016,8 @@
       "base_name": "TERRA MATER WILD",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "ES:.Terra.Mater.WILD.be",
-      "source_display": "ES: Terra Mater WILD",
-      "score": 95.0,
-      "method": "pass3-fuzzy"
-    },
-    {
-      "name": "PRIME: THE REAL HOUSEWIVES RAW",
-      "base_name": "THE REAL HOUSEWIVES",
-      "stream_id": "",
-      "source": "rakuten",
-      "epg_id": "UK:.The.Real.Housewives.be",
-      "source_display": "UK: The Real Housewives",
+      "epg_id": "FR:.Terra.Mater.WILD.be",
+      "source_display": "FR: Terra Mater WILD",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
@@ -5116,8 +5076,8 @@
       "base_name": "XENA WARRIOR PRINCESS",
       "stream_id": "",
       "source": "rakuten",
-      "epg_id": "SE:.Xena:.Warrior.Princess.be",
-      "source_display": "SE: Xena: Warrior Princess",
+      "epg_id": "NO:.Xena:.Warrior.Princess.be",
+      "source_display": "NO: Xena: Warrior Princess",
       "score": 95.0,
       "method": "pass3-fuzzy"
     },
