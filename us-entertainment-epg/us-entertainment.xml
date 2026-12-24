@@ -409814,461 +409814,6 @@
     <display-name>US: KTLA LOS ANGELES HD</display-name>
     <icon src="http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&amp;h=270" />
   </channel>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223060000 +0000" stop="20261223064500 +0000">
-    <title lang="en">KTLA 5 News at 10</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2005</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223064500 +0000" stop="20261223070000 +0000">
-    <title lang="en">KTLA 5 Sports Final</title>
-    <date>2015</date>
-    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223070000 +0000" stop="20261223073500 +0000">
-    <title lang="en">KTLA 5 News at 11</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2014</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223073500 +0000" stop="20261223080500 +0000">
-    <title lang="en">Friends</title>
-    <desc lang="en">When you're young and single in the city, your friends are your family. A tight-knit group of friends living in Manhattan -- three girls and three guys -- navigate the complexities of adulthood and rely on the companionship, comfort and support they get from each other to deal with the pressures of life.</desc>
-    <credits>
-      <actor>Jennifer Aniston</actor>
-      <actor>Courteney Cox Arquette</actor>
-      <actor>Lisa Kudrow</actor>
-    </credits>
-    <date>1994</date>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223080500 +0000" stop="20261223083500 +0000">
-    <title lang="en">Friends</title>
-    <desc lang="en">When you're young and single in the city, your friends are your family. A tight-knit group of friends living in Manhattan -- three girls and three guys -- navigate the complexities of adulthood and rely on the companionship, comfort and support they get from each other to deal with the pressures of life.</desc>
-    <credits>
-      <actor>Jennifer Aniston</actor>
-      <actor>Courteney Cox Arquette</actor>
-      <actor>Lisa Kudrow</actor>
-    </credits>
-    <date>1994</date>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7892603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223083500 +0000" stop="20261223090500 +0000">
-    <title lang="en">The Big Bang Theory</title>
-    <sub-title lang="en">The Maternal Capacitance</sub-title>
-    <desc lang="en">Leonard and Penny are drawn together after a disastrous visit from Leonard's mother (Christine Baranski).</desc>
-    <credits>
-      <actor>Johnny Galecki</actor>
-      <actor>Jim Parsons</actor>
-      <actor>Kaley Cuoco</actor>
-      <director>Mark Cendrowski</director>
-    </credits>
-    <date>2009</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E15</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>ATP</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223090500 +0000" stop="20261223093500 +0000">
-    <title lang="en">The Big Bang Theory</title>
-    <sub-title lang="en">The Zarnecki Incursion</sub-title>
-    <desc lang="en">The guys try to figure out who hacked Sheldon's online-game account.</desc>
-    <credits>
-      <actor>Johnny Galecki</actor>
-      <actor>Jim Parsons</actor>
-      <actor>Kaley Cuoco</actor>
-      <director>Peter Chakos</director>
-    </credits>
-    <date>2011</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E19</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>S</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>6</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>ATP</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223093500 +0000" stop="20261223100500 +0000">
-    <title lang="en">Two and a Half Men</title>
-    <sub-title lang="en">Apologies for the Frivolity</sub-title>
-    <desc lang="en">Charlie does not realize that his latest girlfriend is a younger version of his mother.</desc>
-    <credits>
-      <actor>Charlie Sheen</actor>
-      <actor>Jon Cryer</actor>
-      <actor>Angus T. Jones</actor>
-      <director>Gary Halvorson</director>
-    </credits>
-    <date>2006</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sitcom</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7895721_b_h10_af.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E6</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>12</value>
-    </rating>
-    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
-      <value>K7</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>13+</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle Fernsehen">
-      <value>12</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>12</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>6</value>
-    </rating>
-    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
-      <value>ATP</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223100500 +0000" stop="20261223103500 +0000">
-    <title lang="en">Scrabble</title>
-    <desc lang="en">Wordsmiths battle it out playing a series of addictive, word-based games to win points and add words to a giant Scrabble board in the center of the set.</desc>
-    <credits>
-      <actor>Craig Ferguson</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793079_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E17</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223103500 +0000" stop="20261223110500 +0000">
-    <title lang="en">Trivial Pursuit</title>
-    <desc lang="en">Contestants compete on a giant version of the iconic game board, battling it out over a range of play-along question categories to win wedges and beat each other to the center.</desc>
-    <credits>
-      <actor>LeVar Burton</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Game show</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33793119_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E77</episode-num>
-    <premiere lang="en" />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223110500 +0000" stop="20261223113000 +0000">
-    <title lang="en">Police 24/7</title>
-    <desc lang="en">A raw, unfiltered look into the world of sheriff and police departments across the United States as they serve and protect at all costs.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Crime</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E33</episode-num>
-    <previously-shown />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223113000 +0000" stop="20261223120000 +0000">
-    <title lang="en">Judy Justice</title>
-    <sub-title lang="en">The Tenant's Revenge</sub-title>
-    <desc lang="en">A controversial landlord-tenant dispute escalates when two men file dueling restraining orders and sue each other over a security deposit, emotional distress, and harassment.</desc>
-    <credits>
-      <actor>Judy Sheindlin</actor>
-      <actor>Kevin Rasco</actor>
-      <actor>Whitney Kumar</actor>
-      <director>Randy Douthit</director>
-    </credits>
-    <date>2024</date>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Law</category>
-    <icon src="http://dtil.tmsimg.com/assets/p20641302_b_h10_af.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S3 E7</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>14+</value>
-    </rating>
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223120000 +0000" stop="20261223123000 +0000">
-    <title lang="en">KTLA 5 Morning News at 4</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2012</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9458469_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223123000 +0000" stop="20261223130000 +0000">
-    <title lang="en">KTLA 5 Morning News at 4:30</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3514986_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223130000 +0000" stop="20261223140000 +0000">
-    <title lang="en">KTLA 5 Morning News at 5</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2008</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755461_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223140000 +0000" stop="20261223150000 +0000">
-    <title lang="en">KTLA 5 Morning News at 6</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2008</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755463_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223150000 +0000" stop="20261223170000 +0000">
-    <title lang="en">KTLA 5 Morning News at 7</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>1995</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223170000 +0000" stop="20261223180000 +0000">
-    <title lang="en">KTLA 5 Morning News at 9</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2008</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p755464_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223180000 +0000" stop="20261223190000 +0000">
-    <title lang="en">KTLA 5 Morning News at 10</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14220112_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223190000 +0000" stop="20261223200000 +0000">
-    <title lang="en">KTLA 5 Morning News at 11</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2018</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15468956_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223200000 +0000" stop="20261223210000 +0000">
-    <title lang="en">KTLA 5 News at Noon</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2020</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18702368_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223210000 +0000" stop="20261223220000 +0000">
-    <title lang="en">KTLA 5 News at 1</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3514976_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223220000 +0000" stop="20261223230000 +0000">
-    <title lang="en">Off the Clock</title>
-    <desc lang="en">Chris Schauble, Megan Henderson and Henry DiCarlo give viewers their take on the tech trends, superhero news, healthy headlines and more; they show their favorite Southern California spots while discovering more.</desc>
-    <date>2021</date>
-    <category lang="en">Community</category>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p20569224_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261223230000 +0000" stop="20261224000000 +0000">
-    <title lang="en">KTLA 5 News at 3</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2015</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11371685_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261224000000 +0000" stop="20261224003000 +0000">
-    <title lang="en">KTLA 5 News at 4</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2018</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15020116_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261224003000 +0000" stop="20261224040000 +0000">
-    <title lang="en">Live: College Football</title>
-    <desc lang="en">The Stanford Cardinal (7-5) faces the Oregon State Beavers (7-5) at Snapdragon Stadium in the Poinsettia Bowl. Stanford enters on a three-game winning streak with Davis Warren, while Oregon State brings a two-game winning streak with Maalik Murphy.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Playoff sports</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003LMB60.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261224040000 +0000" stop="20261224050000 +0000">
-    <title lang="en">Holiday Lights Spectacular USA</title>
-    <date>2026</date>
-    <category lang="en">Variety</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34845118_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261224050000 +0000" stop="20261224060000 +0000">
-    <title lang="en">Celebration of Service to America Awards</title>
-    <desc lang="en">The NAB Leadership Foundation honors excellence in community service from local radio and television stations throughout the country, highlighting the important role local broadcasting plays in communities.</desc>
-    <date>2026</date>
-    <category lang="en">Special</category>
-    <category lang="en">Awards</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34463996_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261224060000 +0000" stop="20261224064500 +0000">
     <title lang="en">KTLA 5 News at 10</title>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
@@ -410594,21 +410139,14 @@
       <value>14+</value>
     </rating>
   </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261224120000 +0000" stop="20261224123000 +0000">
-    <title lang="en">KTLA 5 Morning News at 4</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2012</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9458469_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="US: KTLA LOS ANGELES HD" start="20261224123000 +0000" stop="20261224130000 +0000">
-    <title lang="en">KTLA 5 Morning News at 4:30</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-    <date>2009</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3514986_b_h8_ab.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261224120000 +0000" stop="20261224130000 +0000">
+    <title lang="en">Off the Clock</title>
+    <desc lang="en">Chris Schauble, Megan Henderson and Henry DiCarlo give viewers their take on the tech trends, superhero news, healthy headlines and more; they show their favorite Southern California spots while discovering more.</desc>
+    <date>2021</date>
+    <category lang="en">Community</category>
+    <category lang="en">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20569224_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
   </programme>
   <programme channel="US: KTLA LOS ANGELES HD" start="20261224130000 +0000" stop="20261224140000 +0000">
     <title lang="en">KTLA 5 Morning News at 5</title>
@@ -412228,13 +411766,803 @@
     <category lang="en">Special</category>
     <category lang="en">Variety</category>
     <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34485896_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p34485896_b_h8_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
     <rating system="USA Parental Rating">
       <value>TVPG</value>
     </rating>
     <rating system="Canadian Parental Rating">
       <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227060000 +0000" stop="20261227064500 +0000">
+    <title lang="en">KTLA 5 News at 10</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2005</date>
+    <category lang="en">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p755466_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227064500 +0000" stop="20261227070000 +0000">
+    <title lang="en">KTLA 5 Sports Final</title>
+    <date>2015</date>
+    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227070000 +0000" stop="20261227073500 +0000">
+    <title lang="en">KTLA 5 News at 11</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2014</date>
+    <category lang="en">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p10749029_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227073500 +0000" stop="20261227080500 +0000">
+    <title lang="en">KTLA 5 Sports Final</title>
+    <date>2015</date>
+    <icon src="http://dtil.tmsimg.com/assets/p11331887_b_h8_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227080500 +0000" stop="20261227083500 +0000">
+    <title lang="en">The Silver and Black Show</title>
+    <desc lang="en">Player interviews; discussing matchups.</desc>
+    <date>2004</date>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p510996_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227083500 +0000" stop="20261227090500 +0000">
+    <title lang="en">The Big Bang Theory</title>
+    <sub-title lang="en">The Celebration Reverberation</sub-title>
+    <desc lang="en">Sheldon plans an authentic "Little House on the Prairie" dinner for Amy's birthday; Leonard receives a Christmas letter from his brother.</desc>
+    <credits>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <director>Mark Cendrowski</director>
+    </credits>
+    <date>2017</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dtil.tmsimg.com/assets/p14215412_b_h8_ad.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S11 E11</episode-num>
+    <previously-shown />
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>0</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>12</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
+      <value>ATP</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227090500 +0000" stop="20261227093500 +0000">
+    <title lang="en">The Big Bang Theory</title>
+    <sub-title lang="en">The Cooper Extraction</sub-title>
+    <desc lang="en">While Sheldon is in Texas, the rest of the gang realize how much he has changed their lives as they decorate the apartment Christmas tree.</desc>
+    <credits>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <director>Mark Cendrowski</director>
+    </credits>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dtil.tmsimg.com/assets/p185554_b_h8_az.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S7 E11</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>12</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>12</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
+      <value>ATP</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227093500 +0000" stop="20261227100200 +0000">
+    <title lang="en">Police 24/7</title>
+    <desc lang="en">A raw, unfiltered look into the world of sheriff and police departments across the United States as they serve and protect at all costs.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Crime</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E31</episode-num>
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227100200 +0000" stop="20261227103200 +0000">
+    <title lang="en">Bathroom Makeover</title>
+    <desc lang="en">Transform your bath affordably in just one day!</desc>
+    <category lang="en">Consumer</category>
+    <category lang="en">Health</category>
+    <category lang="en">House/garden</category>
+    <category lang="en">Self improvement</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30220270_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227103200 +0000" stop="20261227110000 +0000">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+    <category lang="en">Consumer</category>
+    <category lang="en">Shopping</category>
+    <category lang="en">Variety</category>
+    <icon src="http://dtil.tmsimg.com/assets/p459763_b_h8_bq.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>G</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227110000 +0000" stop="20261227120000 +0000">
+    <title lang="en">Natural Blood Pressure Management</title>
+    <desc lang="en">Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+    <category lang="en">Consumer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p29188954_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227120000 +0000" stop="20261227130000 +0000">
+    <title lang="en">Bathroom Makeover</title>
+    <desc lang="en">Transform your bath affordably in just one day!</desc>
+    <category lang="en">Consumer</category>
+    <category lang="en">Health</category>
+    <category lang="en">House/garden</category>
+    <category lang="en">Self improvement</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30220270_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227130000 +0000" stop="20261227133000 +0000">
+    <title lang="en">Police 24/7</title>
+    <desc lang="en">A raw, unfiltered look into the world of sheriff and police departments across the United States as they serve and protect at all costs.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Crime</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33785388_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E33</episode-num>
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227133000 +0000" stop="20261227140000 +0000">
+    <title lang="en">Inside California Politics</title>
+    <date>2020</date>
+    <category lang="en">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18676983_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227140000 +0000" stop="20261227143000 +0000">
+    <title lang="en">California Cooking With Jessica Holmes</title>
+    <desc lang="en">KTLA Morning News anchor Jessica Holmes is in the kitchen whipping up California-inspired dishes.</desc>
+    <credits>
+      <actor>Jessica Holmes</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="en">Cooking</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15960347_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227143000 +0000" stop="20261227150000 +0000">
+    <title lang="en">California Cooking With Jessica Holmes</title>
+    <desc lang="en">KTLA Morning News anchor Jessica Holmes is in the kitchen whipping up California-inspired dishes.</desc>
+    <credits>
+      <actor>Jessica Holmes</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="en">Cooking</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15960347_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227150000 +0000" stop="20261227170000 +0000">
+    <title lang="en">KTLA 5 Morning News at 7</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>1995</date>
+    <category lang="en">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p755453_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227170000 +0000" stop="20261227173000 +0000">
+    <title lang="en">Countdown to the Countdown 2027</title>
+    <date>2026</date>
+    <category lang="en">Special</category>
+    <category lang="en">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34905405_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227173000 +0000" stop="20261227180000 +0000">
+    <title lang="en">Rich on Tech</title>
+    <date>2024</date>
+    <category lang="en">Technology</category>
+    <icon src="http://dtil.tmsimg.com/assets/p28692370_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227180000 +0000" stop="20261227183000 +0000">
+    <title lang="en">Consumer Confidential</title>
+    <desc lang="en">Insider tips on the products and services that impact consumers' daily lives.</desc>
+    <date>2021</date>
+    <category lang="en">Consumer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20056756_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227183000 +0000" stop="20261227190000 +0000">
+    <title lang="en">Consumer Confidential</title>
+    <desc lang="en">Insider tips on the products and services that impact consumers' daily lives.</desc>
+    <date>2021</date>
+    <category lang="en">Consumer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20056756_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227190000 +0000" stop="20261227200000 +0000">
+    <title lang="en">In Touch With Dr. Charles Stanley</title>
+    <desc lang="en">Charles Stanley, pastor of the First Baptist Church in Atlanta, shares his insights on Christian faith and enlightens viewers with spiritual motivation.</desc>
+    <credits>
+      <actor>Charles Stanley</actor>
+    </credits>
+    <date>1979</date>
+    <category lang="en">Religious</category>
+    <icon src="http://dtil.tmsimg.com/assets/p32199893_b_h10_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227200000 +0000" stop="20261227210000 +0000">
+    <title lang="en">Jack Hibbs Real Life</title>
+    <desc lang="en">Desire that through Jesus Christ, you will know real life.</desc>
+    <date>2025</date>
+    <category lang="en">Special</category>
+    <category lang="en">Religious</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31535826_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227210000 +0000" stop="20261227213000 +0000">
+    <title lang="en">Bathroom Makeover</title>
+    <desc lang="en">Transform your bath affordably in just one day!</desc>
+    <category lang="en">Consumer</category>
+    <category lang="en">Health</category>
+    <category lang="en">House/garden</category>
+    <category lang="en">Self improvement</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30220270_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227213000 +0000" stop="20261227220000 +0000">
+    <title lang="en">Natural Blood Pressure Management</title>
+    <desc lang="en">Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+    <category lang="en">Consumer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p29188954_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227220000 +0000" stop="20261227223000 +0000">
+    <title lang="en">Jack Hanna's Into the Wild</title>
+    <sub-title lang="en">Best of Nyungwe</sub-title>
+    <desc lang="en">Jack and his family encounter chimpanzees and colobus monkeys while exploring Rwanda's Nyungwe Forest; traditional tea picking and modern beekeeping.</desc>
+    <credits>
+      <actor>Jack Hanna</actor>
+    </credits>
+    <date>2020</date>
+    <category lang="en">Series</category>
+    <category lang="en">Animals</category>
+    <category lang="en">Educational</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S13 E6</episode-num>
+    <previously-shown />
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227223000 +0000" stop="20261227230000 +0000">
+    <title lang="en">Jack Hanna's Into the Wild</title>
+    <sub-title lang="en">Anti-Poaching Patrol</sub-title>
+    <desc lang="en">The International Anti-Poaching Foundation brings paramilitary techniques to the front lines of a fight to protect Africa's rhinos.</desc>
+    <credits>
+      <actor>Jack Hanna</actor>
+      <director>Guy Nickerson</director>
+    </credits>
+    <date>2012</date>
+    <category lang="en">Series</category>
+    <category lang="en">Animals</category>
+    <category lang="en">Educational</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S5 E7</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227230000 +0000" stop="20261227233000 +0000">
+    <title lang="en">Jack Hanna's Into the Wild</title>
+    <sub-title lang="en">Celebrating Columbus</sub-title>
+    <desc lang="en">The Columbus Zoo; an equine center; a metro park re-introduces a herd of American bison.</desc>
+    <credits>
+      <actor>Jack Hanna</actor>
+      <director>Guy Nickerson</director>
+    </credits>
+    <date>2011</date>
+    <category lang="en">Series</category>
+    <category lang="en">Animals</category>
+    <category lang="en">Educational</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S5 E5</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261227233000 +0000" stop="20261228000000 +0000">
+    <title lang="en">Jack Hanna's Into the Wild</title>
+    <sub-title lang="en">Best of Nyungwe</sub-title>
+    <desc lang="en">Jack and his family encounter chimpanzees and colobus monkeys while exploring Rwanda's Nyungwe Forest; traditional tea picking and modern beekeeping.</desc>
+    <credits>
+      <actor>Jack Hanna</actor>
+    </credits>
+    <date>2020</date>
+    <category lang="en">Series</category>
+    <category lang="en">Animals</category>
+    <category lang="en">Educational</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p410625_b_h8_ae.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S13 E6</episode-num>
+    <previously-shown />
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228000000 +0000" stop="20261228003000 +0000">
+    <title lang="en">The Big Bang Theory</title>
+    <sub-title lang="en">The Prestidigitation Approximation</sub-title>
+    <desc lang="en">Leonard has to choose between Penny and his new girlfriend, Priya; Howard's magic trick drives Sheldon crazy.</desc>
+    <credits>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <director>Mark Cendrowski</director>
+    </credits>
+    <date>2011</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S4 E18</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>12</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>12</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
+      <value>ATP</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228003000 +0000" stop="20261228010000 +0000">
+    <title lang="en">The Big Bang Theory</title>
+    <sub-title lang="en">The Zarnecki Incursion</sub-title>
+    <desc lang="en">The guys try to figure out who hacked Sheldon's online-game account.</desc>
+    <credits>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <director>Peter Chakos</director>
+    </credits>
+    <date>2011</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S4 E19</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>6</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>12</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
+      <value>ATP</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228010000 +0000" stop="20261228013000 +0000">
+    <title lang="en">The Big Bang Theory</title>
+    <sub-title lang="en">The Herb Garden Germination</sub-title>
+    <desc lang="en">Amy and Sheldon spread gossip as part of an experiment; Howard decides to take a big step in his relationship with Bernadette.</desc>
+    <credits>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <director>Mark Cendrowski</director>
+    </credits>
+    <date>2011</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S4 E20</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>6</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>12</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
+      <value>ATP</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228013000 +0000" stop="20261228020000 +0000">
+    <title lang="en">The Big Bang Theory</title>
+    <sub-title lang="en">The Agreement Dissection</sub-title>
+    <desc lang="en">Priya dissects the roommate agreement; the ladies take Sheldon dancing.</desc>
+    <credits>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <director>Mark Cendrowski</director>
+    </credits>
+    <date>2011</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sitcom</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8218988_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S4 E21</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle Fernsehen">
+      <value>6</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>12</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+    <rating system="방송통신심의위원회">
+      <value>15</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
+      <value>ATP</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228020000 +0000" stop="20261228023000 +0000">
+    <title lang="en">KTLA 5 News at 6</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2009</date>
+    <category lang="en">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p7835554_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228023000 +0000" stop="20261228030000 +0000">
+    <title lang="en">KTLA 5 News at 6:30</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <date>2009</date>
+    <category lang="en">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p755462_b_h8_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228030000 +0000" stop="20261228040000 +0000">
+    <title lang="en">Penn &amp; Teller: Fool Us</title>
+    <sub-title lang="en">The Evil Magic Octopus</sub-title>
+    <desc lang="en">Featured magicians include Damien James, Mantas, Andy Gershenzon and Alejandro Linian.</desc>
+    <credits>
+      <actor>Alyson Hannigan</actor>
+      <actor>Penn Jillette</actor>
+      <actor>Teller</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Game show</category>
+    <category lang="en">Mystery</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8449504_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S9 E10</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>12</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>K7</value>
+    </rating>
+  </programme>
+  <programme channel="US: KTLA LOS ANGELES HD" start="20261228040000 +0000" stop="20261228060000 +0000">
+    <title lang="en">Freddie Mercury: The Final Act</title>
+    <desc lang="en">Showcasing the extraordinary final chapter of Freddie Mercury's life and how, after his death from AIDS, Queen staged one of the biggest concerts in history; featuring interviews with Brian May and Roger Taylor of Queen.</desc>
+    <credits>
+      <actor>Brian May</actor>
+      <actor>Elton John</actor>
+      <actor>George Michael</actor>
+      <director>James Rogan</director>
+    </credits>
+    <date>2021</date>
+    <category lang="en">Special</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Music</category>
+    <category lang="en">Concert</category>
+    <category lang="en">Rock</category>
+    <category lang="en">Pop</category>
+    <icon src="http://dtil.tmsimg.com/assets/p21004489_b_h8_ai.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Kijkwijzer">
+      <value>12</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>K12</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>A14</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>0</value>
     </rating>
   </programme>
   <channel id="US: REAL AMERICA'S VOICE HD">
