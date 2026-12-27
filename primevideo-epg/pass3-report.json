@@ -5,15 +5,15 @@
   "new_matches_with_programmes": 502,
   "remaining_unmatched": 318,
   "combined_match_rate_percent": 62.9,
-  "programmes_added": 29333,
+  "programmes_added": 29414,
   "source_programmes": {
-    "pluto": 2434,
-    "samsung": 1086,
-    "roku": 9389,
-    "plex_mjh": 3291,
+    "pluto": 2475,
+    "samsung": 1079,
+    "roku": 9417,
+    "plex_mjh": 3314,
     "canada": 4361,
     "uk": 1840,
-    "whaletv": 94,
+    "whaletv": 90,
     "fanduel": 206,
     "rakuten": 3136,
     "australia": 3324,
@@ -49,7 +49,7 @@
       "source": "whaletv",
       "ok": true,
       "candidate_names": 276,
-      "bytes": 186468
+      "bytes": 184485
     },
     {
       "source": "uk",
@@ -79,25 +79,25 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 932,
-      "bytes": 992749
+      "bytes": 1010521
     },
     {
       "source": "samsung",
       "ok": true,
       "candidate_names": 1186,
-      "bytes": 504548
+      "bytes": 509231
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1500,
-      "bytes": 3542960
+      "bytes": 3539212
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1406,
-      "bytes": 2182167
+      "bytes": 2186347
     }
   ],
   "matches": [
