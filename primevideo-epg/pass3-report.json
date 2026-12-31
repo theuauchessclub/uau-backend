@@ -1,19 +1,19 @@
 {
   "starting_unmatched": 827,
-  "candidate_names_loaded": 12683,
-  "provisional_matches": 520,
-  "new_matches_with_programmes": 508,
-  "remaining_unmatched": 312,
-  "combined_match_rate_percent": 63.4,
-  "programmes_added": 35792,
+  "candidate_names_loaded": 12673,
+  "provisional_matches": 519,
+  "new_matches_with_programmes": 507,
+  "remaining_unmatched": 313,
+  "combined_match_rate_percent": 63.3,
+  "programmes_added": 37203,
   "source_programmes": {
     "pluto": 2485,
-    "samsung": 9716,
-    "roku": 8469,
-    "plex_mjh": 1633,
+    "samsung": 9654,
+    "roku": 8404,
+    "plex_mjh": 3192,
     "canada": 4493,
     "uk": 1789,
-    "whaletv": 112,
+    "whaletv": 91,
     "fanduel": 192,
     "rakuten": 3355,
     "australia": 3384,
@@ -49,7 +49,7 @@
       "source": "whaletv",
       "ok": true,
       "candidate_names": 276,
-      "bytes": 190173
+      "bytes": 196467
     },
     {
       "source": "uk",
@@ -79,25 +79,25 @@
       "source": "pluto",
       "ok": true,
       "candidate_names": 932,
-      "bytes": 1017084
+      "bytes": 1008911
     },
     {
       "source": "samsung",
       "ok": true,
-      "candidate_names": 1630,
-      "bytes": 3253214
+      "candidate_names": 1620,
+      "bytes": 3234830
     },
     {
       "source": "roku",
       "ok": true,
       "candidate_names": 1484,
-      "bytes": 3503379
+      "bytes": 3505329
     },
     {
       "source": "plex_mjh",
       "ok": true,
       "candidate_names": 1406,
-      "bytes": 1254145
+      "bytes": 2156707
     }
   ],
   "matches": [
@@ -1525,8 +1525,8 @@
       "name": "PRIME: HALLMARK MOVIES & MORE RAW",
       "base_name": "HALLMARK MOVIES & MORE",
       "stream_id": "",
-      "source": "plex_mjh",
-      "epg_id": "6a1610bebdf296985fd95603-6244cf3c742b0d58cd4f2514",
+      "source": "samsung",
+      "epg_id": "USBD270001633",
       "source_display": "Hallmark Movies & More",
       "score": 100.0,
       "method": "pass3-exact"
@@ -2358,16 +2358,6 @@
       "source": "australia",
       "epg_id": "NBCNEWSNOW.au",
       "source_display": "NBC NEWS NOW",
-      "score": 100.0,
-      "method": "pass3-exact"
-    },
-    {
-      "name": "PRIME: NESN NATION RAW",
-      "base_name": "NESN NATION",
-      "stream_id": "",
-      "source": "samsung",
-      "epg_id": "US300062TG",
-      "source_display": "NESN Nation",
       "score": 100.0,
       "method": "pass3-exact"
     },
